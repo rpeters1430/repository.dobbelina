@@ -11,6 +11,6 @@
   "devDependencies": {
     "@playwright/test": "1.65.1",
     "@types/node": "26.6.7",
-    "agent-browser": "0.44.0"
+    "agent-browser": "0.45.0"
   }
 }
