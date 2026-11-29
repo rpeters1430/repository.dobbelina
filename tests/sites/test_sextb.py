@@ -217,3 +217,21 @@ def test_get_page_html_cloudflare_fallback(monkeypatch):
     assert calls[0][0] == "getHtml"
     assert calls[0][3] is True
     assert calls[1][0] == "flaresolve"
+
+
+def test_list_skips_advertise_card(monkeypatch):
+    html = """
+    <div class="tray-item"><a href="/advertise?placement=card" title="Advertise on SEXTB"></a></div>
+    <div class="tray-item"><a href="/abc-123" title="ABC"><img src="/1.jpg"></a></div>
+    """
+    videos = []
+    monkeypatch.setattr(sextb, "_get_page_html", lambda *a, **k: html)
+    monkeypatch.setattr(sextb.utils, "eod", lambda: None)
+    monkeypatch.setattr(sextb.site, "add_dir", lambda *a, **k: None)
+    monkeypatch.setattr(
+        sextb.site, "add_download_link", lambda *a, **k: videos.append(a[0])
+    )
+
+    sextb.List("https://sextb.net/uncensored/pg-1")
+
+    assert videos == ["ABC"]

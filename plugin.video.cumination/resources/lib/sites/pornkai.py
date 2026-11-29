@@ -32,6 +32,23 @@ site = AdultSite(
 )
 
 
+def _is_cookie_interstitial(html):
+    """True for the tiny "set hc=1 and reload" page PornKai serves to some User-Agents."""
+    return bool(html) and len(html) < 1000 and 'document.cookie="hc=1' in html
+
+
+def _get_page_html(url, referer=""):
+    html = utils.getHtml(url, referer)
+    if _is_cookie_interstitial(html):
+        utils.kodilog("pornkai: cookie interstitial, retrying with hc=1")
+        headers = dict(utils.base_hdrs)
+        headers["Cookie"] = "hc=1"
+        html = utils.getHtml(url, referer, headers=headers)
+        if _is_cookie_interstitial(html):
+            return ""
+    return html
+
+
 @site.register(default_mode=True)
 def Main():
     site.add_dir(
@@ -54,7 +71,7 @@ def Main():
 
 @site.register()
 def List(url):
-    html = utils.getHtml(url, site.url)
+    html = _get_page_html(url, site.url)
     if not html:
         utils.eod()
         return
@@ -264,7 +281,7 @@ def Search(url, keyword=None):
 
 @site.register()
 def Categories(url):
-    cathtml = utils.getHtml(url)
+    cathtml = _get_page_html(url, site.url)
     if not cathtml:
         utils.eod()
         return
@@ -315,6 +332,8 @@ def Categories(url):
 def Playvid(url, name, download=None):
     import re
     videohtml, _ = utils.get_html_with_cloudflare_retry(url, site.url)
+    if _is_cookie_interstitial(videohtml):
+        videohtml = _get_page_html(url, site.url)
     soup = utils.parse_html(videohtml)
     iframes = soup.select('.if_cont iframe, #video2, #video_container iframe, #player_container iframe, iframe[src]')
     iframe = None

@@ -127,6 +127,9 @@ def _load_json_payload(raw_payload):
     except (TypeError, ValueError) as exc:
         utils.kodilog("txxx: invalid JSON payload - {}".format(exc))
         return {}
+    # videofile.php wraps its object in a list.
+    if isinstance(payload, list) and payload:
+        payload = payload[0]
     return payload if isinstance(payload, dict) else {}
 
 

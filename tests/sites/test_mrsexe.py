@@ -67,3 +67,27 @@ def test_playvid_uses_clic_and_plays(monkeypatch):
 
     assert play_calls
     assert play_calls[0][0].endswith("video.mp4")
+
+
+def test_list_skips_sidebar_models_and_reads_caption(monkeypatch):
+    html = """
+    <ul class="thumb-list"><li><div class="thumbnail">
+      <a href="/fille/310/charlotte.html"><img src="//i/c.jpg"><h5>Charlotte</h5></a></div></li></ul>
+    <ul class="thumb-list"><li class="hd"><a class="thumbnail" href="/videos/streaming/a-1.html">
+      <figure><img src="//i/1.jpg"><figcaption><span class="duration">35 min</span>
+      Un couple</figcaption></figure></a></li></ul>
+    <li class="arrow unavailable"><a href="/">prev</a></li>
+    <li class="arrow"><a href="/videos/page1.html">suivant</a></li>
+    """
+    videos, dirs = [], []
+    monkeypatch.setattr(mrsexe.utils, "getHtml", lambda url, ref="": html)
+    monkeypatch.setattr(mrsexe.utils, "eod", lambda: None)
+    monkeypatch.setattr(
+        mrsexe.site, "add_download_link", lambda *a, **k: videos.append(a[:2])
+    )
+    monkeypatch.setattr(mrsexe.site, "add_dir", lambda *a, **k: dirs.append(a[1]))
+
+    mrsexe.List(mrsexe.site.url)
+
+    assert videos == [("Un couple", mrsexe.site.url + "videos/streaming/a-1.html")]
+    assert dirs == [mrsexe.site.url + "videos/page1.html"]

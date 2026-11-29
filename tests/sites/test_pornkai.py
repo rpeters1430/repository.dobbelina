@@ -127,3 +127,36 @@ def test_list_disambiguates_duplicate_titles(monkeypatch):
     assert downloads[1]["name"] == "Shared Video Title (2)"
 
 
+
+
+INTERSTITIAL = (
+    '<!doctype html><script>document.cookie="hc=1;path=/;max-age=86400";'
+    'if(document.cookie.indexOf("hc=1")>=0)location.reload();</script>'
+)
+
+
+def test_list_retries_past_cookie_interstitial(monkeypatch):
+    listing = (
+        '<div class="thumbnail"><a class="thumbnail_link" href="/view?key=1"></a>'
+        '<a class="thumbnail_title">One</a><img src="//x/1.jpg"></div>'
+    )
+    cookies, videos = [], []
+    headers_before = dict(pornkai.utils.base_hdrs)
+
+    def fake_get_html(url, referer=None, headers=None):
+        cookies.append((headers or {}).get("Cookie"))
+        return listing if cookies[-1] == "hc=1" else INTERSTITIAL
+
+    monkeypatch.setattr(pornkai.utils, "getHtml", fake_get_html)
+    monkeypatch.setattr(pornkai.utils, "eod", lambda: None)
+    monkeypatch.setattr(pornkai.site, "add_dir", lambda *a, **k: None)
+    monkeypatch.setattr(
+        pornkai.site, "add_download_link", lambda *a, **k: videos.append(a[0])
+    )
+
+    pornkai.List("https://pornkai.com/videos?q=porn&sort=new&page=1")
+
+    assert cookies == [None, "hc=1"]
+    assert videos == ["One"]
+    # The shared header dict must not pick up the cookie.
+    assert pornkai.utils.base_hdrs == headers_before

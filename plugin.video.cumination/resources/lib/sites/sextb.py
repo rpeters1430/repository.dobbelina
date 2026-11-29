@@ -139,7 +139,7 @@ def List(url):
             continue
 
         videopage = utils.safe_get_attr(link, "href")
-        if not videopage:
+        if not videopage or "/advertise" in videopage:
             continue
         if videopage.startswith("/"):
             videopage = urllib_parse.urljoin(site.url, videopage)

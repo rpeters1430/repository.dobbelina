@@ -45,7 +45,7 @@ def execute_triage_requests(requests: list[dict[str, Any]], repo: str | None = N
                     with tempfile.NamedTemporaryFile("w", encoding="utf-8", delete=False, suffix=".md") as f:
                         f.write(body)
                         temp_body_path = f.name
-                    run_gh(["issue", "edit", issue_number, "--body-file", temp_body_path, "--add-label", labels] + repo_args)
+                    run_gh(["issue", "edit", issue_number, "--title", title, "--body-file", temp_body_path, "--add-label", labels] + repo_args)
                     Path(temp_body_path).unlink(missing_ok=True)
                 executed_summary.append(f"{site}: REOPEN #{issue_number}")
             else:
@@ -64,7 +64,7 @@ def execute_triage_requests(requests: list[dict[str, Any]], repo: str | None = N
                     with tempfile.NamedTemporaryFile("w", encoding="utf-8", delete=False, suffix=".md") as f:
                         f.write(body)
                         temp_body_path = f.name
-                    run_gh(["issue", "edit", issue_number, "--body-file", temp_body_path, "--add-label", labels] + repo_args)
+                    run_gh(["issue", "edit", issue_number, "--title", title, "--body-file", temp_body_path, "--add-label", labels] + repo_args)
                     Path(temp_body_path).unlink(missing_ok=True)
                 if comment:
                     with tempfile.NamedTemporaryFile("w", encoding="utf-8", delete=False, suffix=".md") as f:

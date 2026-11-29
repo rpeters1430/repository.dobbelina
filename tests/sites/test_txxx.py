@@ -119,3 +119,28 @@ def test_list_handles_null_title(monkeypatch):
 
     assert len(downloads) == 1
     assert downloads[0] == "Valid Video"
+
+
+def test_playvid_accepts_list_wrapped_payload(monkeypatch):
+    """videofile.php answers with a one-element list, not an object."""
+    played = []
+    raw = "aHR0cHM6Ly9jZG4udGVzdC92LmC0NA=="
+
+    class FakePlayer:
+        def __init__(self, *a, **k):
+            self.progress = type("P", (), {"update": lambda *a: None, "close": lambda *a: None})()
+
+        def play_from_direct_link(self, url):
+            played.append(url)
+
+    monkeypatch.setattr(
+        txxx.utils, "getHtml", lambda *a, **k: json.dumps([{"video_url": raw}])
+    )
+    monkeypatch.setattr(txxx.utils, "VideoPlayer", FakePlayer)
+    from resources.lib.decrypters import txxx as decrypter
+
+    monkeypatch.setattr(decrypter, "Tdecode", lambda v: "https://cdn.test/v.mp4")
+
+    txxx.Playvid("https://txxx.com/123", "name")
+
+    assert played == ["https://cdn.test/v.mp4|Referer=https://txxx.com/"]
