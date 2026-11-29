@@ -1,228 +1,223 @@
 # Live Smoke Report
 
-- Generated: `2026-11-28T06:21:27.971232`
+- Generated: `2026-11-29T06:22:15.667544`
 - Sites: `209`
 - Steps: `main, list, categories, search, play, search_play`
-- Result: `PASS 157` | `WARN 1` | `FAIL 49` | `ERROR 0` | `SKIP 2`
+- Result: `PASS 170` | `WARN 1` | `FAIL 36` | `ERROR 0` | `SKIP 2`
 
 | Site | Overall | Main | List | Categories | Search | Play | Search play | Time |
 |---|---|---|---|---|---|---|---|---:|
-| 3movs | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.8s |
-| aagmaal | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 6.3s |
-| analdin | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.5s |
-| archivebate | PASS | PASS | PASS | SKIP | SKIP | PASS | SKIP | 2.4s |
-| awmnet | PASS | PASS | SKIP | SKIP | SKIP | SKIP | SKIP | 2.2s |
-| bongacams | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 1.2s |
-| camhub | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.4s |
-| celebsroulette | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.0s |
-| curbate | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 4.8s |
-| erome | PASS | PASS | SKIP | SKIP | PASS | PASS | PASS | 1.6s |
-| familypornhd | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.1s |
-| fpoxxx | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 2.5s |
-| freshporno | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 2.1s |
-| hanime | FAIL | PASS | SKIP | SKIP | FAIL | FAIL | SKIP | 36.9s |
-| heavyr | PASS | PASS | SKIP | PASS | PASS | PASS | PASS | 4.0s |
-| hentaicity | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.7s |
-| hentaistream | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 4.1s |
-| hornyfap | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.7s |
-| hqporner | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.8s |
-| japteenx | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.7s |
-| javhdporn | FAIL | PASS | PASS | PASS | PASS | FAIL | FAIL | 3.0s |
-| josporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.9s |
-| lemoncams | PASS | PASS | SKIP | SKIP | PASS | SKIP | SKIP | 0.9s |
-| mangoporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.2s |
-| myfreecams | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 1.2s |
-| naughtyblog | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 34.5s |
-| nltubes | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 8.4s |
-| okxxx | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.4s |
-| peekvids | FAIL | PASS | PASS | PASS | FAIL | SKIP | FAIL | 1.7s |
-| playvids | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 8.3s |
-| porndish | PASS | PASS | PASS | SKIP | SKIP | PASS | SKIP | 1.6s |
-| porngo | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.0s |
-| pornhub | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 18.7s |
-| porno1hu | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 6.4s |
-| pornone | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.1s |
-| porntrex | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.0s |
+| 3movs | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.3s |
+| aagmaal | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 7.0s |
+| analdin | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.3s |
+| archivebate | PASS | PASS | PASS | SKIP | SKIP | PASS | SKIP | 2.7s |
+| awmnet | PASS | PASS | PASS | PASS | SKIP | PASS | SKIP | 5.0s |
+| bongacams | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 1.8s |
+| camhub | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.9s |
+| celebsroulette | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.6s |
+| curbate | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 4.1s |
+| erome | PASS | PASS | SKIP | SKIP | PASS | PASS | PASS | 2.1s |
+| familypornhd | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.9s |
+| fpoxxx | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.0s |
+| freshporno | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 4.3s |
+| hanime | FAIL | PASS | SKIP | SKIP | FAIL | FAIL | SKIP | 37.5s |
+| heavyr | PASS | PASS | SKIP | PASS | PASS | PASS | PASS | 3.8s |
+| hentaicity | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.5s |
+| hentaistream | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 4.6s |
+| hornyfap | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.3s |
+| hqporner | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.0s |
+| japteenx | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.4s |
+| javhdporn | FAIL | PASS | PASS | PASS | PASS | FAIL | FAIL | 3.8s |
+| josporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.1s |
+| lemoncams | PASS | PASS | SKIP | SKIP | PASS | SKIP | SKIP | 1.0s |
+| mangoporn | FAIL | FAIL | SKIP | SKIP | SKIP | SKIP | SKIP | 35.2s |
+| myfreecams | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 1.1s |
+| naughtyblog | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 15.2s |
+| nltubes | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 9.5s |
+| okxxx | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 5.0s |
+| peekvids | PASS | PASS | PASS | PASS | PASS | SKIP | SKIP | 2.7s |
+| playvids | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.6s |
+| porndish | PASS | PASS | PASS | SKIP | SKIP | PASS | SKIP | 1.7s |
+| porngo | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 10.2s |
+| pornhub | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 9.9s |
+| porno1hu | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 6.0s |
+| pornone | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.4s |
+| porntrex | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 6.1s |
 | premiumporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 10.8s |
-| seaporn | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 32.2s |
-| someporn | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 5.2s |
+| seaporn | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 33.2s |
+| someporn | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 5.1s |
 | stripchat | PASS | PASS | SKIP | SKIP | SKIP | SKIP | SKIP | 0.2s |
-| sxyprn | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 77.0s |
-| thepornarea | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.9s |
-| tokyomotion | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.8s |
-| tubxporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.8s |
-| vipporns | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 8.1s |
-| watchmdh | PASS | PASS | SKIP | SKIP | SKIP | SKIP | SKIP | 35.2s |
-| whereismyporn | PASS | PASS | SKIP | SKIP | PASS | PASS | PASS | 3.6s |
-| xhamster | FAIL | PASS | PASS | PASS | PASS | FAIL | FAIL | 4.9s |
-| xmoviesforyou | PASS | PASS | PASS | SKIP | SKIP | PASS | SKIP | 1.4s |
-| xsharings | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 0.9s |
-| xxdbx | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.7s |
-| youcrazyx | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.7s |
-| yrprno | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.8s |
-| 6xtube | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.9s |
-| aagmaalpro | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.3s |
-| animeidhentai | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 7.7s |
-| asianviralhub | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 0.9s |
-| beeg | PASS | PASS | SKIP | PASS | SKIP | SKIP | SKIP | 0.7s |
-| cam4 | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 0.6s |
+| sxyprn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.3s |
+| thepornarea | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 2.2s |
+| tokyomotion | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.0s |
+| tubxporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.0s |
+| vipporns | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 4.2s |
+| watchmdh | PASS | PASS | SKIP | SKIP | SKIP | SKIP | SKIP | 0.7s |
+| whereismyporn | PASS | PASS | SKIP | SKIP | PASS | PASS | PASS | 4.4s |
+| xhamster | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.8s |
+| xmoviesforyou | PASS | PASS | PASS | SKIP | SKIP | PASS | SKIP | 1.6s |
+| xsharings | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 0.8s |
+| xxdbx | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 4.1s |
+| youcrazyx | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.8s |
+| yrprno | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.6s |
+| 6xtube | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.6s |
+| aagmaalpro | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.2s |
+| animeidhentai | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 13.8s |
+| asianviralhub | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.4s |
+| beeg | PASS | PASS | SKIP | PASS | SKIP | SKIP | SKIP | 0.5s |
+| cam4 | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 0.5s |
 | camsoda | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 0.5s |
-| chaturbate | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 0.6s |
+| chaturbate | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 0.5s |
 | drtuber | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.7s |
-| erothots | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 5.3s |
-| fapello | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 2.3s |
-| freeomovie | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 6.2s |
-| fullporner | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.9s |
-| hdporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.7s |
-| helloporn | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.8s |
-| hentaidude | FAIL | PASS | PASS | SKIP | FAIL | FAIL | FAIL | 3.3s |
-| hitprn | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.5s |
-| hornysharks | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.8s |
-| hypnotube | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 3.5s |
-| javbangers | PASS | PASS | SKIP | PASS | PASS | PASS | PASS | 7.0s |
-| javmoe | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 3.6s |
-| justfullporn | FAIL | FAIL | SKIP | SKIP | SKIP | SKIP | SKIP | 35.2s |
-| livecamrips | PASS | PASS | PASS | SKIP | PASS | SKIP | SKIP | 4.2s |
-| missav | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.3s |
-| mylust | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.4s |
-| neporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.5s |
-| nonktube | FAIL | PASS | SKIP | SKIP | PASS | FAIL | FAIL | 6.6s |
-| onlyjerk | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 7.6s |
-| perverzija | FAIL | PASS | FAIL | SKIP | FAIL | SKIP | FAIL | 92.3s |
-| pmvhaven | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.3s |
-| pornditt | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 2.2s |
-| pornhat | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.5s |
-| pornkai | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 1.4s |
-| porno24 | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.3s |
-| pornroom | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.9s |
-| pornxp | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 8.6s |
-| reallifecam | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 4.1s |
-| sextb | FAIL | PASS | PASS | SKIP | PASS | FAIL | FAIL | 2.8s |
-| spankbang | PASS | PASS | SKIP | SKIP | SKIP | SKIP | SKIP | 54.0s |
-| sunporno | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.5s |
-| taboofantazy | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.6s |
-| theyarehuge | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.3s |
-| trannyteca | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 6.0s |
-| txxx | FAIL | PASS | SKIP | PASS | PASS | FAIL | FAIL | 5.3s |
-| viralvideosporno | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 9.4s |
-| watchporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.6s |
-| whoreshub | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.8s |
-| xhuzz | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.1s |
-| xnxx | PASS | PASS | SKIP | PASS | PASS | PASS | PASS | 6.1s |
-| xtapesla | FAIL | FAIL | SKIP | SKIP | SKIP | SKIP | SKIP | 35.2s |
-| xxthots | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 1.3s |
-| youjizz | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 23.8s |
-| 85po | FAIL | PASS | SKIP | PASS | FAIL | PASS | FAIL | 2.0s |
+| erothots | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 4.7s |
+| fapello | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.9s |
+| freeomovie | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.3s |
+| fullporner | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.0s |
+| hdporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.4s |
+| helloporn | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.5s |
+| hentaidude | FAIL | PASS | PASS | SKIP | FAIL | FAIL | FAIL | 2.7s |
+| hitprn | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 5.2s |
+| hornysharks | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.0s |
+| hypnotube | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 3.0s |
+| javbangers | PASS | PASS | SKIP | PASS | PASS | PASS | PASS | 6.6s |
+| javmoe | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 2.7s |
+| justfullporn | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 7.5s |
+| livecamrips | PASS | PASS | PASS | SKIP | PASS | SKIP | SKIP | 3.1s |
+| missav | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.2s |
+| mylust | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.8s |
+| neporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.4s |
+| nonktube | PASS | PASS | SKIP | SKIP | PASS | SKIP | SKIP | 6.3s |
+| onlyjerk | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 7.9s |
+| perverzija | PASS | PASS | SKIP | SKIP | PASS | PASS | PASS | 17.8s |
+| pmvhaven | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 2.9s |
+| pornditt | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.6s |
+| pornhat | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.4s |
+| pornkai | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.3s |
+| porno24 | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.0s |
+| pornroom | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.0s |
+| pornxp | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 8.8s |
+| reallifecam | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.5s |
+| sextb | FAIL | PASS | PASS | SKIP | PASS | FAIL | FAIL | 3.4s |
+| spankbang | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 78.0s |
+| sunporno | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.2s |
+| taboofantazy | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.9s |
+| theyarehuge | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.1s |
+| trannyteca | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.8s |
+| txxx | FAIL | PASS | SKIP | PASS | PASS | FAIL | FAIL | 5.4s |
+| viralvideosporno | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 8.9s |
+| watchporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.9s |
+| whoreshub | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.2s |
+| xhuzz | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.8s |
+| xnxx | PASS | PASS | SKIP | PASS | PASS | PASS | PASS | 5.3s |
+| xtapesla | FAIL | FAIL | SKIP | SKIP | SKIP | SKIP | SKIP | 35.3s |
+| xxthots | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 2.0s |
+| youjizz | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 25.6s |
+| 85po | FAIL | PASS | SKIP | PASS | FAIL | PASS | FAIL | 3.3s |
 | absoluporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 7.2s |
-| anybunny | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 136.0s |
-| ask4porn | PASS | PASS | SKIP | SKIP | SKIP | SKIP | SKIP | 35.2s |
-| beemtube | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.7s |
-| camcaps | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 7.7s |
-| camwhoresbay | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.1s |
-| cloudbate | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 4.5s |
-| ecamrips | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 10.8s |
-| eroticage | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.6s |
-| film1k | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.0s |
-| freepornvideos | PASS | PASS | PASS | SKIP | PASS | PASS | SKIP | 14.1s |
-| fullxcinema | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.1s |
-| hdporn92 | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.5s |
-| hentai-moon | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 2.0s |
-| hentaihaven | PASS | PASS | SKIP | SKIP | SKIP | PASS | SKIP | 0.8s |
-| hobbyporn | WARN | PASS | PASS | PASS | PASS | FAIL | PASS | 2.1s |
-| hotleak | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 2.3s |
-| iceporncasting | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.6s |
-| javgg | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 5.9s |
-| javseen | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 6.4s |
-| justporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.0s |
-| longvideos | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.6s |
-| motherless | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | 4.2s |
-| myporntape | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.7s |
-| netfapx | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.5s |
-| noodlemagazine | PASS | PASS | SKIP | SKIP | PASS | PASS | PASS | 2.3s |
-| paradisehill | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.4s |
-| pimpbunny | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 2.7s |
-| porn4k | FAIL | FAIL | SKIP | SKIP | SKIP | SKIP | SKIP | 35.2s |
-| porndoe | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | SKIP | 35.9s |
-| pornhd3x | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 4.2s |
-| pornmd | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 2.0s |
-| porno365 | FAIL | PASS | PASS | SKIP | FAIL | FAIL | FAIL | 6.9s |
-| pornslash | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 8.8s |
-| pornxpert | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.8s |
-| redtube | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 18.0s |
-| sexyporn | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 0.8s |
-| speedporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.4s |
-| superporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.0s |
-| tabootube | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.1s |
-| thothub | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.8s |
-| trendyporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.1s |
-| uflash | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 1.5s |
-| viralxxxporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.1s |
-| watchpornx | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 2.5s |
-| xfreehd | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.0s |
-| xlovecam | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.4s |
-| xoxostream | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 24.5s |
-| xtheatre | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 8.1s |
-| xxxtube | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.8s |
-| youporn | FAIL | PASS | SKIP | SKIP | FAIL | PASS | FAIL | 28.6s |
-| 91porna | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.8s |
-| amateurtv | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 0.4s |
-| anysex | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.1s |
-| avple | FAIL | PASS | PASS | PASS | FAIL | SKIP | FAIL | 24.9s |
-| blendporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.5s |
-| camgirlfap | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.1s |
-| camwhorestv | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.8s |
-| cumlouder | FAIL | PASS | PASS | SKIP | FAIL | SKIP | SKIP | 40.6s |
-| eporner | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 2.9s |
-| eroticmv | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 2.2s |
-| foxnxx | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.6s |
-| freeuseporn | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 4.2s |
-| fyxxr | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.8s |
-| heavyfetish | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.4s |
-| hentai2w | FAIL | PASS | FAIL | SKIP | FAIL | SKIP | FAIL | 1.3s |
-| hentaihavenco | FAIL | PASS | SKIP | PASS | FAIL | PASS | FAIL | 2.2s |
-| homemoviestube | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.6s |
-| hpjav | FAIL | PASS | PASS | SKIP | FAIL | SKIP | SKIP | 36.6s |
-| ikisoda | FAIL | PASS | PASS | SKIP | FAIL | PASS | FAIL | 2.1s |
-| javguru | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.5s |
-| jizzbunker | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.4s |
-| kissjav | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 41.6s |
-| luxuretv | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.1s |
-| mrsexe | FAIL | PASS | PASS | PASS | FAIL | FAIL | FAIL | 4.6s |
+| anybunny | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 135.4s |
+| ask4porn | PASS | PASS | SKIP | SKIP | SKIP | SKIP | SKIP | 35.3s |
+| beemtube | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 7.1s |
+| camcaps | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 8.1s |
+| camwhoresbay | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.0s |
+| cloudbate | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 5.8s |
+| ecamrips | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 12.9s |
+| eroticage | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.2s |
+| film1k | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.9s |
+| freepornvideos | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.1s |
+| fullxcinema | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.9s |
+| hdporn92 | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.3s |
+| hentai-moon | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 2.8s |
+| hentaihaven | PASS | PASS | SKIP | SKIP | SKIP | PASS | SKIP | 1.3s |
+| hobbyporn | WARN | PASS | PASS | PASS | PASS | FAIL | PASS | 2.8s |
+| hotleak | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.0s |
+| iceporncasting | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.4s |
+| javgg | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 2.2s |
+| javseen | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 7.7s |
+| justporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 7.7s |
+| longvideos | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.2s |
+| motherless | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | 4.0s |
+| myporntape | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.5s |
+| netfapx | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.3s |
+| noodlemagazine | PASS | PASS | SKIP | SKIP | PASS | PASS | PASS | 3.0s |
+| paradisehill | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.0s |
+| pimpbunny | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.9s |
+| porn4k | FAIL | FAIL | SKIP | SKIP | SKIP | SKIP | SKIP | 35.3s |
+| porndoe | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | SKIP | 36.5s |
+| pornhd3x | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 5.7s |
+| pornmd | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 3.3s |
+| porno365 | FAIL | PASS | PASS | SKIP | FAIL | FAIL | FAIL | 4.4s |
+| pornslash | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 10.2s |
+| pornxpert | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.0s |
+| redtube | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 25.0s |
+| sexyporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.9s |
+| speedporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.6s |
+| superporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.5s |
+| tabootube | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.0s |
+| thothub | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.3s |
+| trendyporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.2s |
+| uflash | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 3.6s |
+| viralxxxporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 1.6s |
+| watchpornx | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.5s |
+| xfreehd | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.3s |
+| xlovecam | FAIL | PASS | PASS | SKIP | FAIL | PASS | FAIL | 1.9s |
+| xoxostream | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 17.2s |
+| xtheatre | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 8.9s |
+| xxxtube | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 2.9s |
+| youporn | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 22.8s |
+| 91porna | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.6s |
+| amateurtv | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 0.7s |
+| anysex | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.6s |
+| avple | FAIL | PASS | PASS | PASS | FAIL | SKIP | FAIL | 25.5s |
+| blendporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.2s |
+| camgirlfap | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.2s |
+| camwhorestv | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 6.6s |
+| cumlouder | FAIL | PASS | PASS | SKIP | FAIL | SKIP | SKIP | 42.4s |
+| eporner | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 7.0s |
+| eroticmv | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 2.5s |
+| foxnxx | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 4.5s |
+| freeuseporn | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 2.6s |
+| fyxxr | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 5.1s |
+| heavyfetish | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.6s |
+| hentai2w | FAIL | PASS | FAIL | SKIP | FAIL | SKIP | FAIL | 2.8s |
+| hentaihavenco | FAIL | PASS | SKIP | PASS | FAIL | PASS | FAIL | 3.1s |
+| homemoviestube | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.6s |
+| hpjav | FAIL | PASS | PASS | SKIP | FAIL | SKIP | SKIP | 36.2s |
+| ikisoda | FAIL | PASS | PASS | SKIP | FAIL | PASS | FAIL | 3.8s |
+| javguru | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.9s |
+| jizzbunker | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.6s |
+| kissjav | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 42.0s |
+| luxuretv | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.4s |
+| mrsexe | FAIL | PASS | PASS | PASS | FAIL | FAIL | FAIL | 8.1s |
 | naked | PASS | PASS | SKIP | SKIP | SKIP | SKIP | SKIP | 0.2s |
-| netflav | FAIL | PASS | PASS | SKIP | PASS | FAIL | FAIL | 3.4s |
-| notfans | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.3s |
+| netflav | FAIL | PASS | PASS | SKIP | PASS | FAIL | FAIL | 2.3s |
+| notfans | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.5s |
 | peachurnet | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 95.5s |
-| playhdporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.2s |
-| porndig | PASS | PASS | PASS | SKIP | SKIP | PASS | SKIP | 3.4s |
-| pornez | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 6.3s |
+| playhdporn | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.8s |
+| porndig | PASS | PASS | PASS | SKIP | SKIP | PASS | SKIP | 3.2s |
+| pornez | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 6.4s |
 | pornhoarder | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | 35.2s |
-| pornmz | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 8.9s |
-| pornobae | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.1s |
-| porntn | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 3.6s |
-| pornyteen | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.5s |
-| rule34video | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.2s |
-| sinparty | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 0.6s |
-| streamate | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 1.1s |
+| pornmz | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 5.9s |
+| pornobae | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.5s |
+| porntn | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 5.0s |
+| pornyteen | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.7s |
+| rule34video | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.8s |
+| sinparty | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 1.2s |
+| streamate | PASS | PASS | PASS | SKIP | SKIP | SKIP | SKIP | 0.4s |
 | supjav | PASS | PASS | SKIP | SKIP | SKIP | SKIP | SKIP | 35.2s |
-| terebon | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 2.3s |
-| tnaflix | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.0s |
-| tube8 | FAIL | PASS | SKIP | PASS | FAIL | SKIP | FAIL | 23.9s |
-| vaginanl | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.2s |
-| watcherotic | FAIL | PASS | PASS | SKIP | FAIL | PASS | FAIL | 2.3s |
-| webpussi | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.5s |
-| xgirls | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.6s |
-| xmegadrive | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 2.0s |
-| xozilla | FAIL | PASS | SKIP | SKIP | FAIL | SKIP | FAIL | 5.3s |
-| xvideos | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.0s |
-| yespornvip | PASS | PASS | SKIP | SKIP | PASS | PASS | PASS | 2.0s |
-| yourlesbians | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 43.2s |
+| terebon | FAIL | PASS | PASS | PASS | FAIL | PASS | FAIL | 3.3s |
+| tnaflix | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.9s |
+| tube8 | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 23.2s |
+| vaginanl | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.8s |
+| watcherotic | FAIL | PASS | PASS | SKIP | FAIL | PASS | FAIL | 3.7s |
+| webpussi | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.2s |
+| xgirls | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 4.6s |
+| xmegadrive | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.9s |
+| xozilla | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 3.3s |
+| xvideos | PASS | PASS | PASS | PASS | PASS | PASS | PASS | 6.5s |
+| yespornvip | PASS | PASS | SKIP | SKIP | PASS | PASS | PASS | 2.9s |
+| yourlesbians | PASS | PASS | PASS | SKIP | PASS | PASS | PASS | 7.3s |
 
 ## Failures
-
-### freshporno
-- `search`: `Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)` (class: `PARSER`) | url: `https://freshporno.org/search/`
-- `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
-- Notify: `Oh oh: It looks like the page does not exist.`
 
 ### hanime
 - `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `https://hanime.tv`
@@ -234,33 +229,18 @@
 - `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
 
 ### javhdporn
-- `play`: `Site could not find a stream: Oh oh: No video found` (class: `UNKNOWN`) | url: `https://www.javhdporn.net/video/ngod-369-sub/`
+- `play`: `Site could not find a stream: Oh oh: No video found` (class: `UNKNOWN`) | url: `https://www.javhdporn.net/video/jur-929-sub/`
 - `search_play`: `Site could not find a stream: Oh oh: No video found` (class: `UNKNOWN`) | url: `https://www.javhdporn.net/video/ktkc-055/`
 - Notify: `Oh oh: No video found`
 
-### naughtyblog
-- `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `https://www.naughtyblog.org/?s=`
-- `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
-
-### peekvids
-- `search`: `Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)` (class: `PARSER`) | url: `https://www.peekvids.com/videos?q=`
-- `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
-- Notify: `Oh oh: It looks like the page does not exist.`
+### mangoporn
+- `main`: `RuntimeError: FlareSolverr error for https://mangoporn.net/: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1` (class: `ENV`)
+- Notify: `FlareSolverr Failed: FlareSolverr error for https://mangoporn.net/: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1`
 
 ### seaporn
 - `search`: `Search for 'latina' returned no videos (Oh oh: It looks like this website is down.)` (class: `PARSER`) | url: `https://www.seaporn.org/?s=`
 - `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
 - Notify: `Oh oh: It looks like this website is down.`
-
-### sxyprn
-- `search`: `Search for 'latina' returned no videos (Oh oh: It looks like this website is down.)` (class: `PARSER`) | url: `https://sxyprn.net/`
-- `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
-- Notify: `Oh oh: It looks like this website is down.`
-
-### xhamster
-- `play`: `Site could not find a stream: Oh Oh: No playable video found.` (class: `UNKNOWN`) | url: `https://xhamster.com/videos/xhqG2QD`
-- `search_play`: `Site could not find a stream: Oh Oh: No playable video found.` (class: `UNKNOWN`) | url: `https://xhamster.com/videos/xhedzlH`
-- Notify: `Oh Oh: No playable video found.`
 
 ### xsharings
 - `search`: `Search for 'latina' returned no videos (Oh oh: It looks like this website is too slow.)` (class: `PARSER`) | url: `https://xsharings.com/?s=`
@@ -281,41 +261,18 @@
 - `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `https://javmama.me/?s={}&post_type=post`
 - `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
 
-### justfullporn
-- `main`: `RuntimeError: FlareSolverr error for https://justfullporn.net/: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1` (class: `ENV`)
-- Notify: `FlareSolverr Failed: FlareSolverr error for https://justfullporn.net/: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1`
-
-### nonktube
-- `play`: `Play function executed but no playback URL captured (no notifications)` (class: `UNKNOWN`) | url: `https://nonktube.com/video/busty-latina-babalu-enjoys-a-hardcore-pounding-in-her-pussy/`
-- `search_play`: `Play function executed but no playback URL captured (no notifications)` (class: `UNKNOWN`) | url: `https://nonktube.com/video/busty-latina-babalu-enjoys-a-hardcore-pounding-in-her-pussy/`
-
-### perverzija
-- `list`: `List returned no videos` (class: `PARSER`) | url: `https://www.perverzija.com/full-movie/`
-- `search`: `Search for 'latina' returned no videos (Oh oh: It looks like this website is down.)` (class: `PARSER`) | url: `https://www.perverzija.com/?s=`
-- `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
-- Notify: `Oh oh: It looks like this website is down.`
-
-### pornkai
-- `search`: `Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)` (class: `PARSER`) | url: `https://pornkai.com/videos?q={}&sort=best&page=1`
-- `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
-- Notify: `Oh oh: It looks like the page does not exist.`
-
 ### sextb
 - `play`: `Play function executed but no playback URL captured (no notifications)` (class: `UNKNOWN`) | url: `https://sextb.net/advertise?placement=card`
 - `search_play`: `Play function executed but no playback URL captured (no notifications)` (class: `UNKNOWN`) | url: `https://sextb.net/advertise?placement=card`
 
 ### txxx
-- `play`: `Play function executed but no playback URL captured (no notifications)` (class: `UNKNOWN`) | url: `https://txxx.com/21871113`
-- `search_play`: `Play function executed but no playback URL captured (no notifications)` (class: `UNKNOWN`) | url: `https://txxx.com/16211901`
+- `play`: `Play function executed but no playback URL captured (no notifications)` (class: `UNKNOWN`) | url: `https://txxx.com/21873423`
+- `search_play`: `Play function executed but no playback URL captured (no notifications)` (class: `UNKNOWN`) | url: `https://txxx.com/6466225`
 - Notify: `Oh oh: It looks like the page does not exist.`
 
 ### xtapesla
 - `main`: `RuntimeError: FlareSolverr error for https://xtapes.la/?display=tube&filtre=date: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1` (class: `ENV`)
 - Notify: `FlareSolverr Failed: FlareSolverr error for https://xtapes.la/?display=tube&filtre=date: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1`
-
-### xxthots
-- `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `https://xxthots.com/search/{0}/`
-- `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
 
 ### 85po
 - `search`: `Search for 'latina' returned no videos (notify: )` (class: `PARSER`) | url: `https://85po.com/en/search/{}/`
@@ -352,16 +309,12 @@
 - `play`: `Play function executed but no playback URL captured (no notifications)` (class: `UNKNOWN`) | url: `https://porno-365.pro/`
 - `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
 
-### sexyporn
-- `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `https://www.sexyporn.tv/search/`
-- `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
-
 ### uflash
 - `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `http://www.uflash.tv/search?search_type=videos&search_query=`
 - `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
 
-### watchpornx
-- `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `https://watchpornx.com/search/`
+### xlovecam
+- `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `https://www.xlovecam.com/en/`
 - `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
 
 ### youporn
@@ -376,10 +329,6 @@
 ### cumlouder
 - `search`: `RuntimeError: FlareSolverr error for https://www.cumlouder.com/search/?q=latina: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1` (class: `ENV`)
 - Notify: `FlareSolverr Failed: FlareSolverr error for https://www.cumlouder.com/search/?q=latina: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1`
-
-### eporner
-- `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `https://www.eporner.com/search/`
-- `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
 
 ### eroticmv
 - `search`: `Search for 'latina' returned no videos (notify: )` (class: `PARSER`) | url: `http://eroticmv.com/search/`
@@ -410,7 +359,7 @@
 
 ### mrsexe
 - `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `https://www.mrsexe.com/?search=`
-- `play`: `Play function executed but no playback URL captured (no notifications)` (class: `UNKNOWN`) | url: `https://www.mrsexe.com/fille/380/amel-annoga.html`
+- `play`: `Play function executed but no playback URL captured (no notifications)` (class: `UNKNOWN`) | url: `https://www.mrsexe.com/fille/255/carola.html`
 - `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
 
 ### netflav
@@ -426,19 +375,10 @@
 - `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `https://c.terebon.net/search/?q=`
 - `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
 
-### tube8
-- `search`: `Search for 'latina' returned no videos` (class: `PARSER`) | url: `https://www.tube8.com/searches.html?q=`
-- `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
-
 ### watcherotic
 - `search`: `Search for 'latina' returned no videos (notify: )` (class: `PARSER`) | url: `https://watcherotic.com/search/`
 - `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
 - Notify: `notify: `
-
-### xozilla
-- `search`: `Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)` (class: `PARSER`) | url: `https://www.xozilla.com/search/`
-- `search_play`: `Search failed, so no search result to play` (class: `UNKNOWN`)
-- Notify: `Oh oh: It looks like the page does not exist.`
 
 
 ## Failure Classification Summary
