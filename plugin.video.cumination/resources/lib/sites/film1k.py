@@ -22,7 +22,7 @@ site = AdultSite(
     "[COLOR hotpink]Film1k[/COLOR]",
     "https://www.film1k.com/",
     "film1k.png",
-    category="Movies",
+    category="Specialty",
     is_new=True,
 )
 

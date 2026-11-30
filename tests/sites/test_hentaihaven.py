@@ -4,7 +4,7 @@ from resources.lib.sites import hentaihaven
 
 
 def test_site_is_marked_new_hentai_site():
-    assert hentaihaven.site.category == "Hentai"
+    assert hentaihaven.site.category == "Hentai & Anime"
     assert hentaihaven.site.is_new is True
 
 

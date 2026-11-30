@@ -20,7 +20,7 @@ site = AdultSite(
     "[COLOR hotpink]Hentai Haven[/COLOR]",
     "https://hentaihaven.xxx/",
     "hentaihaven.png",
-    category="Hentai",
+    category="Hentai & Anime",
     is_new=True,
 )
 
