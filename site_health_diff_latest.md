@@ -5,44 +5,38 @@
 
 ## Snapshot
 
-- Current: `PASS 170` | `WARN 1` | `FAIL 36` | `ERROR 0` | `SKIP 2`
-- Previous: `PASS 157` | `WARN 1` | `FAIL 49` | `ERROR 0` | `SKIP 2`
+- Current: `PASS 164` | `WARN 1` | `FAIL 42` | `ERROR 0` | `SKIP 2`
+- Previous: `PASS 170` | `WARN 1` | `FAIL 36` | `ERROR 0` | `SKIP 2`
 
 ## Delta Summary
 
-- New failures: `2`
-- Resolved failures: `15`
-- Persistent failures: `34`
-- Site regressions: `2`
-- Step regressions: `3`
+- New failures: `9`
+- Resolved failures: `3`
+- Persistent failures: `33`
+- Site regressions: `9`
+- Step regressions: `18`
 
 ## New Failures
 
-- **mangoporn**: `PASS -> FAIL` (ENV) | main: RuntimeError: FlareSolverr error for https://mangoporn.net/: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1
-- **xlovecam**: `PASS -> FAIL` (PARSER) | search: Search for 'latina' returned no videos
+- **analdin**: `PASS -> FAIL` (PARSER) | search: Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)
+- **fapello**: `PASS -> FAIL` (PARSER) | search: Search for 'kylie' returned no videos
+- **freshporno**: `PASS -> FAIL` (PARSER) | search: Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)
+- **hentaicity**: `PASS -> FAIL` (PARSER) | search: Search for 'latina' returned no videos
+- **redtube**: `PASS -> FAIL` (PARSER) | search: Search for 'latina' returned no videos
+- **sxyprn**: `PASS -> FAIL` (PARSER) | search: Search for 'latina' returned no videos (Oh oh: It looks like this website is down.)
+- **tube8**: `PASS -> FAIL` (PARSER) | search: Search for 'latina' returned no videos
+- **xhamster**: `PASS -> FAIL` (PARSER) | search: Search for 'latina' returned no videos (Oh Oh: No video found.)
+- **xoxostream**: `PASS -> FAIL` (PARSER) | search: Search for 'latina' returned no videos (XOXOstream: No video found!)
 
 ## Resolved Failures
 
-- **eporner**: `FAIL -> PASS`
-- **freshporno**: `FAIL -> PASS`
-- **justfullporn**: `FAIL -> PASS`
-- **naughtyblog**: `FAIL -> PASS`
-- **nonktube**: `FAIL -> PASS`
-- **peekvids**: `FAIL -> PASS`
-- **perverzija**: `FAIL -> PASS`
-- **pornkai**: `FAIL -> PASS`
-- **sexyporn**: `FAIL -> PASS`
-- **sxyprn**: `FAIL -> PASS`
-- **tube8**: `FAIL -> PASS`
-- **watchpornx**: `FAIL -> PASS`
-- **xhamster**: `FAIL -> PASS`
-- **xozilla**: `FAIL -> PASS`
-- **xxthots**: `FAIL -> PASS`
+- **anybunny**: `FAIL -> PASS`
+- **mangoporn**: `FAIL -> PASS`
+- **youporn**: `FAIL -> PASS`
 
 ## Persistent Failures
 
 - **85po**: `FAIL -> FAIL` (PARSER) | search: Search for 'latina' returned no videos (notify: )
-- **anybunny**: `FAIL -> FAIL` (PARSER) | search: Search for 'latina' returned no videos (Oh oh: It looks like this website is down.)
 - **avple**: `FAIL -> FAIL` (BLOCKED) | search: Search for 'latina' returned no videos (FlareSolverr: Cloudflare detected, solving challenge...)
 - **cumlouder**: `FAIL -> FAIL` (ENV) | search: RuntimeError: FlareSolverr error for https://www.cumlouder.com/search/?q=latina: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1
 - **eroticmv**: `FAIL -> FAIL` (PARSER) | search: Search for 'latina' returned no videos (notify: )
@@ -72,12 +66,27 @@
 - **txxx**: `FAIL -> FAIL` (PLAYBACK) | play: Play function executed but no playback URL captured (no notifications)
 - **uflash**: `FAIL -> FAIL` (PARSER) | search: Search for 'latina' returned no videos
 - **watcherotic**: `FAIL -> FAIL` (PARSER) | search: Search for 'latina' returned no videos (notify: )
+- **xlovecam**: `FAIL -> FAIL` (PARSER) | search: Search for 'latina' returned no videos
 - **xsharings**: `FAIL -> FAIL` (PARSER) | search: Search for 'latina' returned no videos (Oh oh: It looks like this website is too slow.)
 - **xtapesla**: `FAIL -> FAIL` (ENV) | main: RuntimeError: FlareSolverr error for https://xtapes.la/?display=tube&filtre=date: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1
-- **youporn**: `FAIL -> FAIL` (PARSER) | search: Search for 'latina' returned no videos
 
 ## Step Regressions
 
-- **mangoporn** `main`: `PASS -> FAIL` (ENV) | RuntimeError: FlareSolverr error for https://mangoporn.net/: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1
-- **xlovecam** `search`: `PASS -> FAIL` (PARSER) | Search for 'latina' returned no videos
-- **xlovecam** `search_play`: `PASS -> FAIL` (UNKNOWN) | Search failed, so no search result to play
+- **analdin** `search`: `PASS -> FAIL` (PARSER) | Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)
+- **analdin** `search_play`: `PASS -> FAIL` (UNKNOWN) | Search failed, so no search result to play
+- **fapello** `search`: `PASS -> FAIL` (PARSER) | Search for 'kylie' returned no videos
+- **fapello** `search_play`: `PASS -> FAIL` (UNKNOWN) | Search failed, so no search result to play
+- **freshporno** `search`: `PASS -> FAIL` (PARSER) | Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)
+- **freshporno** `search_play`: `PASS -> FAIL` (UNKNOWN) | Search failed, so no search result to play
+- **hentaicity** `search`: `PASS -> FAIL` (PARSER) | Search for 'latina' returned no videos
+- **hentaicity** `search_play`: `PASS -> FAIL` (UNKNOWN) | Search failed, so no search result to play
+- **redtube** `search`: `PASS -> FAIL` (PARSER) | Search for 'latina' returned no videos
+- **redtube** `search_play`: `PASS -> FAIL` (UNKNOWN) | Search failed, so no search result to play
+- **sxyprn** `search`: `PASS -> FAIL` (PARSER) | Search for 'latina' returned no videos (Oh oh: It looks like this website is down.)
+- **sxyprn** `search_play`: `PASS -> FAIL` (UNKNOWN) | Search failed, so no search result to play
+- **tube8** `search`: `PASS -> FAIL` (PARSER) | Search for 'latina' returned no videos
+- **tube8** `search_play`: `PASS -> FAIL` (UNKNOWN) | Search failed, so no search result to play
+- **xhamster** `search`: `PASS -> FAIL` (PARSER) | Search for 'latina' returned no videos (Oh Oh: No video found.)
+- **xhamster** `search_play`: `PASS -> FAIL` (UNKNOWN) | Search failed, so no search result to play
+- **xoxostream** `search`: `PASS -> FAIL` (PARSER) | Search for 'latina' returned no videos (XOXOstream: No video found!)
+- **xoxostream** `search_play`: `PASS -> FAIL` (UNKNOWN) | Search failed, so no search result to play
