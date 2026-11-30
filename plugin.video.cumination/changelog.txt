@@ -1,3 +1,14 @@
+[B]Version 1.1.503[/B]
+- Merge pull request #484 from rpeters1430/imgbot
+- [ImgBot] Optimize images
+- Merge pull request #481 from rpeters1430/renovate/patch-dependencies
+- Merge pull request #483 from rpeters1430/fix/open-issue-site-repairs
+- fix: add missing logos and valid categories for new sites
+- fix: repair pornkai, txxx, mrsexe, hentai-moon and sextb listings
+- chore(deps): update dependency @types/node to v26.6.11
+- Merge pull request #482 from rpeters1430/renovate/minor-dependencies
+- chore(deps): update dependency agent-browser to v0.45.0
+
 [B]Version 1.1.502[/B]
 - feat: add PornXpert, Film1k, Hentai Haven, global search, connection tests, and live site status
 - fix: clean up upstream sync, CI checks, and nightly site-health triage
