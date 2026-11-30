@@ -91,6 +91,9 @@ def List(url):
         videopage = urllib_parse.urljoin(
             site.url, utils.safe_get_attr(link, "href", default="")
         )
+        if not videopage.startswith(site.url):
+            # Native ads share the video card markup.
+            continue
         name = utils.cleantext(
             utils.safe_get_attr(link, "title", default="")
             or utils.safe_get_text(link, default="")
@@ -268,9 +271,10 @@ def _add_next_page(soup, current_url, mode):
     next_url = ""
     if next_link:
         next_url = utils.safe_get_attr(next_link, "href", default="")
-        if not next_url:
+        if not next_url or next_url.startswith("#"):
+            next_url = ""
             params = utils.safe_get_attr(next_link, "data-parameters", default="")
-            match = re.search(r"(from(?:_videos)?)=(\d+)", params)
+            match = re.search(r"(from(?:_videos)?)(?:\+from_albums)?[=:](\d+)", params)
             if match:
                 query = urllib_parse.parse_qs(urllib_parse.urlparse(current_url).query)
                 query[match.group(1)] = [match.group(2)]

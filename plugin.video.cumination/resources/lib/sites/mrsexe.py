@@ -26,7 +26,7 @@ from resources.lib.adultsite import AdultSite
 site = AdultSite(
     "mrsexe",
     "[COLOR hotpink]Mr Sexe[/COLOR]",
-    "https://www.mrsexe.com/",
+    "https://www.mrsexe.tv/",
     "mrsexe.png",
     "mrsexe",
     category="Video Tubes",
@@ -59,8 +59,12 @@ def List(url):
     listhtml = utils.getHtml(url, "")
     soup = utils.parse_html(listhtml)
 
-    container = soup.select_one("ul.thumb-list") or soup.find(
-        "ul", class_=lambda c: c and "thumb-list" in c
+    # The sidebar's model thumbnails use the same class and come first, so
+    # prefer the first list that actually links to videos.
+    containers = soup.select("ul.thumb-list")
+    container = next(
+        (ul for ul in containers if ul.select_one("a[href*='/streaming/']")),
+        containers[0] if containers else None,
     )
     if not container:
         utils.eod()
@@ -83,7 +87,14 @@ def List(url):
         name_tag = item.select_one(".infos h5, h5, .title")
         name = utils.safe_get_text(name_tag) if name_tag else ""
         if not name:
-            name = utils.safe_get_attr(link, "title") or utils.safe_get_text(link, default="")
+            name = utils.safe_get_attr(link, "title")
+        if not name:
+            caption = item.select_one("figcaption")
+            if caption:
+                # Only the bare text: the spans hold the duration and icons.
+                name = "".join(caption.find_all(string=True, recursive=False)).strip()
+        if not name:
+            name = utils.safe_get_text(link, default="")
         name = utils.cleantext(name)
         if not name:
             continue
@@ -92,7 +103,7 @@ def List(url):
             name, videopage, "Playvid", img, name, duration=duration, quality=quality
         )
 
-    next_link = soup.select_one("li.arrow a") or soup.select_one("a.next")
+    next_link = soup.select_one("li.arrow:not(.unavailable) a") or soup.select_one("a.next")
     if next_link:
         site.add_dir(
             "Next Page",

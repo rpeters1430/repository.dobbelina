@@ -76,3 +76,18 @@ def test_execute_triage_requests_propagates_github_cli_failure(monkeypatch):
             [{"action": "CLOSE", "site": "pornhub", "issue_number": "42"}],
             repo="test/repo",
         )
+
+
+@pytest.mark.parametrize("action", ["UPDATE", "CREATE_OR_REOPEN"])
+def test_execute_triage_requests_refreshes_title(monkeypatch, action):
+    gh_calls = []
+    monkeypatch.setattr(
+        "scripts.automate_triage.run_gh", lambda args: gh_calls.append(args)
+    )
+
+    execute_triage_requests(
+        [{"action": action, "site": "x", "issue_number": "7", "title": "New title", "body": "b"}]
+    )
+
+    edit = next(c for c in gh_calls if c[:2] == ["issue", "edit"])
+    assert edit[edit.index("--title") + 1] == "New title"

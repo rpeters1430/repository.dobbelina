@@ -124,3 +124,26 @@ def test_tags_parse_links(monkeypatch):
     labels = [entry[0] for entry in dirs]
     assert "Elf" in labels[0]
     assert any("Dragon" in label for label in labels)
+
+
+def test_search_listing_skips_ads_and_pages(monkeypatch):
+    html = """
+    <div class="item"><a href="https://ads.example/x" title="Ad"><img src="a.jpg"></a></div>
+    <div class="item"><a href="/videos/1/one/" title="One"><img src="1.jpg"></a></div>
+    <li class="next"><a href="#search"
+      data-parameters="q:milf;category_ids:;sort_by:;from_videos+from_albums:2">Next</a></li>
+    """
+    videos, dirs = [], []
+    monkeypatch.setattr(hentai_moon.utils, "getHtml", lambda *a, **k: html)
+    monkeypatch.setattr(hentai_moon.utils, "eod", lambda: None)
+    monkeypatch.setattr(
+        hentai_moon.site, "add_download_link", lambda *a, **k: videos.append(a[0])
+    )
+    monkeypatch.setattr(hentai_moon.site, "add_dir", lambda *a, **k: dirs.append(a[1]))
+
+    hentai_moon.List(
+        "https://hentai-moon.com/search/milf/?mode=async&function=get_block&q=milf&from_videos=1"
+    )
+
+    assert videos == ["One"]
+    assert len(dirs) == 1 and "q=milf" in dirs[0] and "from_videos=2" in dirs[0]

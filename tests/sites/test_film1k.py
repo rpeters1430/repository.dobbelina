@@ -4,7 +4,7 @@ from resources.lib.sites import film1k
 
 
 def test_site_is_marked_new_movie_site():
-    assert film1k.site.category == "Movies"
+    assert film1k.site.category == "Specialty"
     assert film1k.site.is_new is True
 
 
