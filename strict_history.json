@@ -1,7 +1,7 @@
 {
   "sites": {
     "anybunny": {
-      "consecutive_healthy": 1,
+      "consecutive_healthy": 2,
       "healthy_baseline": {
         "item_count": 177,
         "unique_title_ratio": 0.9944,
@@ -9,7 +9,7 @@
         "thumbnail_coverage": 1.0,
         "description_coverage": 0.887
       },
-      "open_failure_signature": "fcd7ffa654c373c7",
+      "open_failure_signature": "",
       "last_state": "HEALTHY",
       "runs": [
         {
@@ -62,13 +62,6 @@
           "failure_signature": ""
         },
         {
-          "state": "HEALTHY",
-          "failed_stage": null,
-          "classification": "NONE",
-          "message": "All strict checks passed",
-          "failure_signature": ""
-        },
-        {
           "state": "BLOCKED",
           "failed_stage": "listing",
           "classification": "CHALLENGE",
@@ -102,6 +95,13 @@
           "classification": "CHALLENGE",
           "message": "Listing failed: Insufficient items (0 < 5)",
           "failure_signature": "fcd7ffa654c373c7"
+        },
+        {
+          "state": "HEALTHY",
+          "failed_stage": null,
+          "classification": "NONE",
+          "message": "All strict checks passed",
+          "failure_signature": ""
         },
         {
           "state": "HEALTHY",
@@ -225,7 +225,7 @@
       ]
     },
     "cam4": {
-      "consecutive_healthy": 114,
+      "consecutive_healthy": 115,
       "healthy_baseline": {
         "item_count": 63,
         "unique_title_ratio": 1.0,
@@ -337,7 +337,7 @@
       ]
     },
     "camsoda": {
-      "consecutive_healthy": 59,
+      "consecutive_healthy": 60,
       "healthy_baseline": {
         "item_count": 104,
         "unique_title_ratio": 1.0,
@@ -449,7 +449,7 @@
       ]
     },
     "chaturbate": {
-      "consecutive_healthy": 45,
+      "consecutive_healthy": 46,
       "healthy_baseline": {
         "item_count": 119,
         "unique_title_ratio": 1.0,
@@ -561,7 +561,7 @@
       ]
     },
     "luxuretv": {
-      "consecutive_healthy": 67,
+      "consecutive_healthy": 68,
       "healthy_baseline": {
         "item_count": 170,
         "unique_title_ratio": 1.0,
@@ -673,24 +673,17 @@
       ]
     },
     "missav": {
-      "consecutive_healthy": 5,
+      "consecutive_healthy": 6,
       "healthy_baseline": {
-        "item_count": 34,
+        "item_count": 35,
         "unique_title_ratio": 1.0,
         "unique_url_ratio": 1.0,
         "thumbnail_coverage": 1.0,
-        "description_coverage": 0.7647
+        "description_coverage": 0.7714
       },
       "open_failure_signature": "",
       "last_state": "HEALTHY",
       "runs": [
-        {
-          "state": "HEALTHY",
-          "failed_stage": null,
-          "classification": "NONE",
-          "message": "All strict checks passed",
-          "failure_signature": ""
-        },
         {
           "state": "HEALTHY",
           "failed_stage": null,
@@ -781,17 +774,24 @@
           "classification": "NONE",
           "message": "All strict checks passed",
           "failure_signature": ""
+        },
+        {
+          "state": "HEALTHY",
+          "failed_stage": null,
+          "classification": "NONE",
+          "message": "All strict checks passed",
+          "failure_signature": ""
         }
       ]
     },
     "porndig": {
-      "consecutive_healthy": 46,
+      "consecutive_healthy": 47,
       "healthy_baseline": {
-        "item_count": 73,
+        "item_count": 75,
         "unique_title_ratio": 1.0,
         "unique_url_ratio": 1.0,
-        "thumbnail_coverage": 0.9726,
-        "description_coverage": 0.9589
+        "thumbnail_coverage": 0.9733,
+        "description_coverage": 0.96
       },
       "open_failure_signature": "",
       "last_state": "HEALTHY",
@@ -897,9 +897,9 @@
       ]
     },
     "pornhub": {
-      "consecutive_healthy": 5,
+      "consecutive_healthy": 6,
       "healthy_baseline": {
-        "item_count": 193,
+        "item_count": 197,
         "unique_title_ratio": 1.0,
         "unique_url_ratio": 1.0,
         "thumbnail_coverage": 1.0,
@@ -908,13 +908,6 @@
       "open_failure_signature": "",
       "last_state": "HEALTHY",
       "runs": [
-        {
-          "state": "HEALTHY",
-          "failed_stage": null,
-          "classification": "NONE",
-          "message": "All strict checks passed",
-          "failure_signature": ""
-        },
         {
           "state": "HEALTHY",
           "failed_stage": null,
@@ -1005,28 +998,28 @@
           "classification": "NONE",
           "message": "All strict checks passed",
           "failure_signature": ""
-        }
-      ]
-    },
-    "pornkai": {
-      "consecutive_healthy": 1,
-      "healthy_baseline": {
-        "item_count": 457,
-        "unique_title_ratio": 0.9781,
-        "unique_url_ratio": 1.0,
-        "thumbnail_coverage": 1.0,
-        "description_coverage": 0.7877
-      },
-      "open_failure_signature": "fe268667485a111c",
-      "last_state": "HEALTHY",
-      "runs": [
+        },
         {
           "state": "HEALTHY",
           "failed_stage": null,
           "classification": "NONE",
           "message": "All strict checks passed",
           "failure_signature": ""
-        },
+        }
+      ]
+    },
+    "pornkai": {
+      "consecutive_healthy": 2,
+      "healthy_baseline": {
+        "item_count": 457,
+        "unique_title_ratio": 0.9825,
+        "unique_url_ratio": 1.0,
+        "thumbnail_coverage": 1.0,
+        "description_coverage": 0.7877
+      },
+      "open_failure_signature": "",
+      "last_state": "HEALTHY",
+      "runs": [
         {
           "state": "BROKEN",
           "failed_stage": "listing",
@@ -1117,14 +1110,21 @@
           "classification": "NONE",
           "message": "All strict checks passed",
           "failure_signature": ""
+        },
+        {
+          "state": "HEALTHY",
+          "failed_stage": null,
+          "classification": "NONE",
+          "message": "All strict checks passed",
+          "failure_signature": ""
         }
       ]
     },
     "spankbang": {
-      "consecutive_healthy": 2,
+      "consecutive_healthy": 3,
       "healthy_baseline": {
         "item_count": 134,
-        "unique_title_ratio": 1.0,
+        "unique_title_ratio": 0.9925,
         "unique_url_ratio": 1.0,
         "thumbnail_coverage": 1.0,
         "description_coverage": 0.9776
@@ -1132,13 +1132,6 @@
       "open_failure_signature": "",
       "last_state": "HEALTHY",
       "runs": [
-        {
-          "state": "HEALTHY",
-          "failed_stage": null,
-          "classification": "NONE",
-          "message": "All strict checks passed",
-          "failure_signature": ""
-        },
         {
           "state": "HEALTHY",
           "failed_stage": null,
@@ -1229,11 +1222,18 @@
           "classification": "NONE",
           "message": "All strict checks passed",
           "failure_signature": ""
+        },
+        {
+          "state": "HEALTHY",
+          "failed_stage": null,
+          "classification": "NONE",
+          "message": "All strict checks passed",
+          "failure_signature": ""
         }
       ]
     },
     "streamate": {
-      "consecutive_healthy": 114,
+      "consecutive_healthy": 115,
       "healthy_baseline": {
         "item_count": 103,
         "unique_title_ratio": 1.0,
@@ -1345,7 +1345,7 @@
       ]
     },
     "thothub": {
-      "consecutive_healthy": 37,
+      "consecutive_healthy": 38,
       "healthy_baseline": {
         "item_count": 100,
         "unique_title_ratio": 0.98,
@@ -1457,7 +1457,7 @@
       ]
     },
     "xnxx": {
-      "consecutive_healthy": 5,
+      "consecutive_healthy": 6,
       "healthy_baseline": {
         "item_count": 249,
         "unique_title_ratio": 0.996,
@@ -1468,13 +1468,6 @@
       "open_failure_signature": "",
       "last_state": "HEALTHY",
       "runs": [
-        {
-          "state": "HEALTHY",
-          "failed_stage": null,
-          "classification": "NONE",
-          "message": "All strict checks passed",
-          "failure_signature": ""
-        },
         {
           "state": "BROKEN",
           "failed_stage": "playback",
@@ -1565,11 +1558,18 @@
           "classification": "NONE",
           "message": "All strict checks passed",
           "failure_signature": ""
+        },
+        {
+          "state": "HEALTHY",
+          "failed_stage": null,
+          "classification": "NONE",
+          "message": "All strict checks passed",
+          "failure_signature": ""
         }
       ]
     },
     "xvideos": {
-      "consecutive_healthy": 79,
+      "consecutive_healthy": 80,
       "healthy_baseline": {
         "item_count": 148,
         "unique_title_ratio": 1.0,
@@ -1693,13 +1693,6 @@
       "last_state": "BROKEN",
       "runs": [
         {
-          "state": "BLOCKED",
-          "failed_stage": "media",
-          "classification": "HTML_PAYLOAD",
-          "message": "Media probing failed: Server returned HTML page instead of media content",
-          "failure_signature": "827126aca61b1422"
-        },
-        {
           "state": "BROKEN",
           "failed_stage": "listing",
           "classification": "PARSER",
@@ -1789,14 +1782,21 @@
           "classification": "HTML_PAYLOAD",
           "message": "Media probing failed: Server returned HTML page instead of media content",
           "failure_signature": "24e5eba93c23e2c2"
+        },
+        {
+          "state": "BROKEN",
+          "failed_stage": "media",
+          "classification": "HTML_PAYLOAD",
+          "message": "Media probing failed: Server returned HTML page instead of media content",
+          "failure_signature": "24e5eba93c23e2c2"
         }
       ]
     },
     "yourlesbians": {
-      "consecutive_healthy": 39,
+      "consecutive_healthy": 40,
       "healthy_baseline": {
-        "item_count": 77,
-        "unique_title_ratio": 0.987,
+        "item_count": 76,
+        "unique_title_ratio": 0.9868,
         "unique_url_ratio": 1.0,
         "thumbnail_coverage": 1.0,
         "description_coverage": 0.0
