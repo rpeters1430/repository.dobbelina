@@ -8,20 +8,20 @@
 
 | Priority Site | State | Stage | Classification | Consecutive Healthy | Signature |
 | --- | --- | --- | --- | ---: | --- |
-| `anybunny` | `HEALTHY` | `-` | `NONE` | 2 | `-` |
+| `anybunny` | `HEALTHY` | `-` | `NONE` | 3 | `-` |
 | `ask4porn` | `BLOCKED` | `listing` | `CHALLENGE` | 0 | `fcd7ffa654c373c7` |
-| `cam4` | `HEALTHY` | `-` | `NONE` | 115 | `-` |
-| `camsoda` | `HEALTHY` | `-` | `NONE` | 60 | `-` |
-| `chaturbate` | `HEALTHY` | `-` | `NONE` | 46 | `-` |
-| `luxuretv` | `HEALTHY` | `-` | `NONE` | 68 | `-` |
-| `missav` | `HEALTHY` | `-` | `NONE` | 6 | `-` |
-| `porndig` | `HEALTHY` | `-` | `NONE` | 47 | `-` |
-| `pornhub` | `HEALTHY` | `-` | `NONE` | 6 | `-` |
-| `pornkai` | `HEALTHY` | `-` | `NONE` | 2 | `-` |
-| `spankbang` | `HEALTHY` | `-` | `NONE` | 3 | `-` |
-| `streamate` | `HEALTHY` | `-` | `NONE` | 115 | `-` |
-| `thothub` | `HEALTHY` | `-` | `NONE` | 38 | `-` |
-| `xnxx` | `HEALTHY` | `-` | `NONE` | 6 | `-` |
-| `xvideos` | `HEALTHY` | `-` | `NONE` | 80 | `-` |
-| `youporn` | `BROKEN` | `media` | `HTML_PAYLOAD` | 0 | `24e5eba93c23e2c2` |
-| `yourlesbians` | `HEALTHY` | `-` | `NONE` | 40 | `-` |
+| `cam4` | `HEALTHY` | `-` | `NONE` | 116 | `-` |
+| `camsoda` | `HEALTHY` | `-` | `NONE` | 61 | `-` |
+| `chaturbate` | `HEALTHY` | `-` | `NONE` | 47 | `-` |
+| `luxuretv` | `HEALTHY` | `-` | `NONE` | 69 | `-` |
+| `missav` | `HEALTHY` | `-` | `NONE` | 7 | `-` |
+| `porndig` | `HEALTHY` | `-` | `NONE` | 48 | `-` |
+| `pornhub` | `HEALTHY` | `-` | `NONE` | 7 | `-` |
+| `pornkai` | `HEALTHY` | `-` | `NONE` | 3 | `-` |
+| `spankbang` | `HEALTHY` | `-` | `NONE` | 4 | `-` |
+| `streamate` | `HEALTHY` | `-` | `NONE` | 116 | `-` |
+| `thothub` | `HEALTHY` | `-` | `NONE` | 39 | `-` |
+| `xnxx` | `HEALTHY` | `-` | `NONE` | 7 | `-` |
+| `xvideos` | `HEALTHY` | `-` | `NONE` | 81 | `-` |
+| `youporn` | `BROKEN` | `search_play` | `MEDIA_HTTP_ERROR` | 0 | `2e9c0565cbb7557e` |
+| `yourlesbians` | `HEALTHY` | `-` | `NONE` | 41 | `-` |
