@@ -1,27 +1,27 @@
 # Strict Priority Site Health Summary
 
-- **Healthy:** 15
+- **Healthy:** 14
 - **Broken:** 1
-- **Blocked:** 1
+- **Blocked:** 2
 - **Harness Error:** 0
 - **Not Tested:** 0
 
 | Priority Site | State | Stage | Classification | Consecutive Healthy | Signature |
 | --- | --- | --- | --- | ---: | --- |
-| `anybunny` | `HEALTHY` | `-` | `NONE` | 3 | `-` |
+| `anybunny` | `BLOCKED` | `listing` | `CHALLENGE` | 0 | `fcd7ffa654c373c7` |
 | `ask4porn` | `BLOCKED` | `listing` | `CHALLENGE` | 0 | `fcd7ffa654c373c7` |
-| `cam4` | `HEALTHY` | `-` | `NONE` | 116 | `-` |
-| `camsoda` | `HEALTHY` | `-` | `NONE` | 61 | `-` |
-| `chaturbate` | `HEALTHY` | `-` | `NONE` | 47 | `-` |
-| `luxuretv` | `HEALTHY` | `-` | `NONE` | 69 | `-` |
-| `missav` | `HEALTHY` | `-` | `NONE` | 7 | `-` |
-| `porndig` | `HEALTHY` | `-` | `NONE` | 48 | `-` |
-| `pornhub` | `HEALTHY` | `-` | `NONE` | 7 | `-` |
-| `pornkai` | `HEALTHY` | `-` | `NONE` | 3 | `-` |
-| `spankbang` | `HEALTHY` | `-` | `NONE` | 4 | `-` |
-| `streamate` | `HEALTHY` | `-` | `NONE` | 116 | `-` |
-| `thothub` | `HEALTHY` | `-` | `NONE` | 39 | `-` |
-| `xnxx` | `HEALTHY` | `-` | `NONE` | 7 | `-` |
-| `xvideos` | `HEALTHY` | `-` | `NONE` | 81 | `-` |
-| `youporn` | `BROKEN` | `search_play` | `MEDIA_HTTP_ERROR` | 0 | `2e9c0565cbb7557e` |
-| `yourlesbians` | `HEALTHY` | `-` | `NONE` | 41 | `-` |
+| `cam4` | `HEALTHY` | `-` | `NONE` | 117 | `-` |
+| `camsoda` | `HEALTHY` | `-` | `NONE` | 62 | `-` |
+| `chaturbate` | `HEALTHY` | `-` | `NONE` | 48 | `-` |
+| `luxuretv` | `HEALTHY` | `-` | `NONE` | 70 | `-` |
+| `missav` | `HEALTHY` | `-` | `NONE` | 8 | `-` |
+| `porndig` | `HEALTHY` | `-` | `NONE` | 49 | `-` |
+| `pornhub` | `HEALTHY` | `-` | `NONE` | 8 | `-` |
+| `pornkai` | `HEALTHY` | `-` | `NONE` | 4 | `-` |
+| `spankbang` | `HEALTHY` | `-` | `NONE` | 5 | `-` |
+| `streamate` | `HEALTHY` | `-` | `NONE` | 117 | `-` |
+| `thothub` | `HEALTHY` | `-` | `NONE` | 40 | `-` |
+| `xnxx` | `HEALTHY` | `-` | `NONE` | 8 | `-` |
+| `xvideos` | `HEALTHY` | `-` | `NONE` | 82 | `-` |
+| `youporn` | `BROKEN` | `media` | `MEDIA_HTTP_ERROR` | 0 | `f819cad72d7e5ef5` |
+| `yourlesbians` | `HEALTHY` | `-` | `NONE` | 42 | `-` |
