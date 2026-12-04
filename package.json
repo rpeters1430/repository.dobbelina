@@ -21,7 +21,7 @@
   "homepage": "https://github.com/rpeters1430/repository.dobbelina#readme",
   "devDependencies": {
     "@playwright/mcp": "0.0.86",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@types/node": "26.6.11"
   },
   "dependencies": {
