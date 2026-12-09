@@ -66,6 +66,7 @@ def test_list_parses_fixture(monkeypatch):
     assert len(downloads) == 24
     assert downloads[0]["name"] == "Lena The Plug Full Video Uncut PPV Sex Tape With Gattouz0 Leaked"
     assert downloads[0]["url"].startswith("https://viralxxxporn.com/video/468174/")
+    assert downloads[0]["icon"] == "https://imgcdn.viralxxxporn.com/contents/videos_screenshots/468000/468174/preview.jpg"
     assert downloads[0]["mode"] == "Playvid"
     assert downloads[0]["duration"] == ""
 
@@ -155,7 +156,7 @@ def test_models_parses_items_and_thumbs(monkeypatch):
     assert dirs[0]["name"] == "Sophie Rain"
     assert dirs[0]["url"] == "https://viralxxxporn.com/models/sophie-rain/"
     assert dirs[0]["mode"] == "List"
-    assert dirs[0]["icon"] == "https://imgcdn.viralxxxporn.com/contents/videos_screenshots/553000/553026/800x450/1.jpg"
+    assert dirs[0]["icon"] == "https://imgcdn.viralxxxporn.com/contents/videos_screenshots/553000/553026/preview.jpg"
 
 
 def test_categories_and_models_extract_gallery_card_thumbs(monkeypatch):
@@ -208,9 +209,9 @@ def test_categories_and_models_extract_gallery_card_thumbs(monkeypatch):
 
     assert len(dirs) == 2
     assert dirs[0]["name"] == "18 Year Old"
-    assert dirs[0]["icon"] == "https://imgcdn.viralxxxporn.com/contents/videos_screenshots/561000/561106/800x450/1.jpg"
+    assert dirs[0]["icon"] == "https://imgcdn.viralxxxporn.com/contents/videos_screenshots/561000/561106/preview.jpg"
     assert dirs[1]["name"] == "Sophie Rain"
-    assert dirs[1]["icon"] == "https://imgcdn.viralxxxporn.com/contents/videos_screenshots/552000/552362/800x450/1.jpg"
+    assert dirs[1]["icon"] == "https://imgcdn.viralxxxporn.com/contents/videos_screenshots/552000/552362/preview.jpg"
 
 
 def test_search(monkeypatch):

@@ -96,7 +96,7 @@ def List(url):
     for video in jdata.get("videos", []):
         name = video.get("title", "")
         img = video.get("thumbnailUrl", "")
-        video_url = video.get("videoUrl", video.get("hlsMasterPlaylistUrl", ""))
+        video_url = video.get("videoUrl") or video.get("hlsMasterPlaylistUrl") or ""
         duration = _format_duration(video)
         height = video.get("height")
         quality = "{}p".format(height) if height else ""

@@ -97,3 +97,36 @@ def test_list_handles_invalid_json_payload(monkeypatch):
     pmvhaven.List("https://pmvhaven.com/api/videos/search?limit=32&page=1&q=test")
 
     assert downloads == []
+
+
+def test_list_falls_back_to_hls_when_video_url_is_none(monkeypatch):
+    """Search responses return videoUrl=None with hlsMasterPlaylistUrl set."""
+    payload = {
+        "videos": [
+            {
+                "title": "HLS Search Result",
+                "thumbnailUrl": "https://video.pmvhaven.com/thumb.webp",
+                "videoUrl": None,
+                "hlsMasterPlaylistUrl": "https://video.pmvhaven.com/master.m3u8",
+                "durationSeconds": 90,
+            }
+        ],
+        "pagination": {"hasNext": False},
+    }
+
+    downloads = []
+
+    monkeypatch.setattr(pmvhaven.utils, "getHtml", lambda url, referer=None: json.dumps(payload))
+    monkeypatch.setattr(pmvhaven.utils, "eod", lambda: None)
+    monkeypatch.setattr(
+        pmvhaven.site,
+        "add_download_link",
+        lambda name, url, mode, icon, desc="", **kw: downloads.append(
+            {"name": name, "url": url, "icon": icon}
+        ),
+    )
+
+    pmvhaven.List("https://pmvhaven.com/api/videos/search?limit=32&page=1&q=test")
+
+    assert len(downloads) == 1
+    assert downloads[0]["url"] == "https://video.pmvhaven.com/master.m3u8"

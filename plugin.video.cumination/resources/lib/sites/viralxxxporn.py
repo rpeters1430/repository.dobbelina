@@ -10,6 +10,8 @@ the Free Software Foundation, either version 3 of the License, or
 
 from __future__ import annotations
 
+import re
+
 from six.moves import urllib_parse
 
 from resources.lib import utils
@@ -42,7 +44,9 @@ def _extract_thumb(img):
     for attr in ("data-original", "data-webp", "data-src", "src"):
         val = img.get(attr)
         if val and not val.startswith("data:") and not val.endswith(".mp4"):
-            return _absolute_url(val)
+            # Sized screenshots (e.g. 800x450/1.jpg) are WebP data served as
+            # image/jpeg, which Kodi cannot decode; preview.jpg is a real JPEG.
+            return re.sub(r"/\d+x\d+/\d+\.jpg(?=$|[?#])", "/preview.jpg", _absolute_url(val))
     return ""
 
 
