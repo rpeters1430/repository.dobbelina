@@ -1,43 +1,51 @@
 # Upstream Triage Report
 
-Generated: 2026-11-26
-Pending commits: 94 (grouped into 94 items)
+Generated: 2026-12-08
+Pending commits: 111 (grouped into 110 items)
 
 Run `python scripts/sync_manager.py` (interactive) to review/cherry-pick, or `python scripts/sync_manager.py --report` to regenerate this file.
 
-## New Sites Available (0)
+## New Sites Available (4)
 
 Sites touched by these commits don't exist in our fork yet. Candidates for new site modules.
 
-_None._
+| Group | Commits | Sites | New Sites | Playback | Message(s) |
+|---|---|---|---|---|---|
+| #2062 | `813a567a` | classicadultcinema | classicadultcinema |  | classicadultcinema new site fixes #2062 |
+| #2033 | `658175ae`, `905c69d0` | wildkittys | wildkittys |  | Wildkittys - #2033<br>Wildkittys - #2033 |
+| 502ef004 | `502ef004` | amateurpornreal | amateurpornreal |  | AmateurPornReal - new site |
+| dd19f575 | `dd19f575` | xfantazy | xfantazy |  | xfantazy - new site |
 
-## Needs Review (9)
+## Needs Review (11)
 
 Touches a site we have that isn't BeautifulSoup-migrated, or mentions playback/decrypt - worth reviewing for porting.
 
 | Group | Commits | Sites | New Sites | Playback | Message(s) |
 |---|---|---|---|---|---|
-| c8bf334a | `c8bf334a` | 3movs | - |  | 3Movs fixed pagination |
-| cc8e0aab | `cc8e0aab` | 3movs | - |  | Add files via upload |
-| #2056 | `b804dd77` | 3movs | - |  | 3movs #2056 |
-| #2029 | `165b78cf` | perverzija | - | yes | perverzija playback & pervtube #2029 fixes #2053 |
+| afd892f8 | `afd892f8` | hanime | - | yes | hanime - update listing, login and playback for v11 API; improve caching, tag filters, quality selection and video metadata |
+| 74a36e43 | `74a36e43` | taboofantazy | - | yes | taboofantazy listing, playback |
+| 026416c1 | `026416c1` | anybunny | - | yes | anybunny playback fix |
+| #2065 | `4455157d` | 3movs, amateurtv, animeidhentai, camsoda, hanime, incesto69, nltubes, perverzija, porno365, pornroom, porntrex, seaporn, thothub, xlovecam, xtheatre, yespornvip | - |  | code cleanup + perverzija fixes #2065 |
+| 0313fdef | `0313fdef` | asianviralhub | - |  | asianviralhub listing |
+| 35d78780 | `35d78780` | beeg | - |  | beeg -  listing, categories |
 | a6175792 | `a6175792` | camcaps, watcherotic | - |  | camcaps logo |
 | ab89390f | `ab89390f` | camsoda | - |  | thumbnail_clean.py kodi 18 compatible final |
 | 3896369f | `3896369f` | bongacams, cam4, camsoda, sinparty, stripchat | - |  | Refresh images fix |
 | 7beaee0e | `7beaee0e` | amateurtv, bongacams, cam4, camsoda, chaturbate, naked, sinparty, streamate, stripchat | - |  | replaced the path to textures13.db with utils.TEXTURESDB |
 | bcd41438 | `bcd41438` | allclassic, archivebate, blendporn, hdporn92, heroero, incesto69, javguru, onlyjerk, porndish, pornkai, terebon, trendyporn, tubxporn, xfreehd, youcrazyx, yrprno | - |  | Merge branch 'main' of https://github.com/dobbelina/repository.cumination |
 
-## Likely Already Covered (20)
+## Likely Already Covered (21)
 
 Only touches BeautifulSoup-migrated sites we already have - spot-check, likely skip.
 
 | Group | Commits | Sites | New Sites | Playback | Message(s) |
 |---|---|---|---|---|---|
-| #2043 | `cab8318a` | archivebate, terebon | - |  | terebon, archivebate fixes #2043 |
-| ede00196 | `ede00196` | yespornvip | - |  | - YesPorn.vip fixed listing |
-| #2058 | `261cd0f4` | yespornvip | - |  | YesPorn.vip  #2058 |
-| 11ce5d81 | `11ce5d81` | aagmaal, aagmaalpro, xsharings | - |  | Various fixes |
-| 32fa6d47 | `32fa6d47` | aagmaal, aagmaalpro, viralvideosporno, xsharings | - |  | "Don't ask for videohost" |
+| e40257f0 | `e40257f0` | aagmaalpro, netflav | - |  | aagmaalpro replaced by aagmaal.tech |
+| 5db9b7aa | `5db9b7aa` | freeuseporn | - |  | freeuseporn listing |
+| 8592c8a2 | `8592c8a2` | javmoe | - |  | javmoe removed |
+| 42044b48 | `42044b48` | nltubes | - |  | 12milf.nl, Sextube.nl |
+| ebaea0a4 | `ebaea0a4` | nonktube | - |  | nonktube fix |
+| 4f93cfe9 | `4f93cfe9` | reallifecam | - |  | reallifecams.us removed |
 | 3b4714c1 | `3b4714c1` | watcherotic | - |  | watcherotic - fix thumbnails (Kodi 22) |
 | f4efca1a | `f4efca1a` | watcherotic | - |  | watcherotic logo |
 | 5005dc51 | `5005dc51` | homemoviestube | - |  | hitprn - pagination, gotopage, thumbnails |
@@ -54,30 +62,39 @@ Only touches BeautifulSoup-migrated sites we already have - spot-check, likely s
 | 218f6992 | `218f6992` | hdporn92 | - |  | Hdporn92 categories to channels |
 | #2024 | `f14f9b23` | watchporn | - |  | watchporn - fixes #2024 |
 
-## Auto-Skip (65)
+## Auto-Skip (74)
 
 No site module changes detected (changelog/icon/docs/version-bump-style commits).
 
 | Group | Commits | Sites | New Sites | Playback | Message(s) |
 |---|---|---|---|---|---|
-| 2319dfa9 | `2319dfa9` | - | - |  | utils - code cleanup |
-| beece3f8 | `beece3f8` | - | - |  | Player menu ratings button |
+| a501281e | `a501281e` | showcamrips, wildkittys | - |  | Wildkittys - new site |
+| fa7d6ae7 | `fa7d6ae7` | amateurpornreal | - |  | Delete plugin.video.cumination/resources/lib/sites/amateurpornreal.py |
+| 360508dd | `360508dd` | showcamrips | - |  | Showcamrips fixed pagination, player |
+| 683e493c | `683e493c` | - | - |  | utils added description (re_desc) to videos_list |
+| a9e9abdd | `a9e9abdd` | showcamrips | - |  | Showcamrips |
+| 0a64d5a7 | `0a64d5a7` | - | - |  | Sync |
+| 79069048 | `79069048` | - | - |  | Small fix |
+| c6c8dcf8 | `c6c8dcf8` | - | - |  | Updated to VLC-Parser-1.1 |
+| efae057e | `efae057e` | - | - |  | delete |
+| 4d48821a | `4d48821a` | - | - |  | Updated to VLC-Parser-1.1 |
+| cec565ea | `cec565ea` | - | - |  | dummy document |
+| 797fd59d | `797fd59d` | - | - |  | VLC-Parser-1.0 updated |
+| bca11fd0 | `bca11fd0` | xfantazy | - |  | xfantazy new site |
+| d4b59b80 | `d4b59b80` | - | - |  | xfantazy - new site |
+| 2177f6d2 | `2177f6d2` | - | - |  | utils.py - videos_list |
 | eb7ef229 | `eb7ef229` | - | - |  | Remove rating during internetstream |
 | 5bb6558a | `5bb6558a` | - | - |  | Tiny change MusicVisualisation.xml |
-| #2055 | `654fd676` | erogarga | - | yes | erogarga playback #2055 |
-| e04a2859 | `e04a2859` | - | - |  | Add files via upload |
 | 58bb72ec | `58bb72ec` | - | - |  | Artist - Album divider fix |
 | 322a9248 | `322a9248` | - | - |  | Music player title fix |
 | ca8100b4 | `ca8100b4` | - | - |  | Added kbps & channels to music player |
 | af228b7b | `af228b7b` | - | - |  | switched places HDR image |
 | 4edad015 | `4edad015` | - | - |  | Added fps.png |
-| 55e9b1fe | `55e9b1fe` | - | - |  | Add files via upload |
 | 649c6805 | `649c6805` | - | - |  | Added gradient 480, 540, 576 .png |
 | 764a4372 | `764a4372` | - | - |  | changed letter-spacing png, 480, 540, 576 |
 | aa4bc5a6 | `aa4bc5a6` | - | - |  | Updated 480, 540 .png |
 | e995f53c | `e995f53c` | - | - |  | Changed , SD to 480, 540, 576 |
 | 2b7f2e6e | `2b7f2e6e` | - | - |  | Added missing 8K.png |
-| cb353344 | `cb353344` | - | - |  | Update av1.png |
 | 4c60679b | `4c60679b` | - | - |  | Confluence Special |
 | ffb60e7c | `ffb60e7c` | - | - |  | Confluence Special |
 | 61e1578a | `61e1578a` | - | - |  | Final code cleanup |
