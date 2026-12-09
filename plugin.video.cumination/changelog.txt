@@ -1,3 +1,14 @@
+[B]Version 1.1.504[/B]
+- fix: repair viralxxxporn JPEG thumbnails and pmvhaven HLS search fallback
+- Merge pull request #488 from rpeters1430/renovate/patch-dependencies
+- chore(deps): update dependency @playwright/test to v1.65.2
+- Merge pull request #486 from rpeters1430/renovate/ghcr.io-germondai-trawl
+- Merge pull request #487 from rpeters1430/renovate/github-actions-digest-updates
+- chore(deps): update ghcr.io/germondai/trawl docker digest to 00a6f2e
+- chore(deps): update ghcr.io/germondai/trawl docker digest to 00a6f2e
+- Merge pull request #485 from rpeters1430/renovate/github-actions-digest-updates
+- chore(deps): update actions/setup-node digest to 8fccf15
+
 [B]Version 1.1.503[/B]
 - Merge pull request #484 from rpeters1430/imgbot
 - [ImgBot] Optimize images
