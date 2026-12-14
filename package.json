@@ -20,9 +20,9 @@
   },
   "homepage": "https://github.com/rpeters1430/repository.dobbelina#readme",
   "devDependencies": {
-    "@playwright/mcp": "0.0.86",
+    "@playwright/mcp": "0.0.87",
     "@playwright/test": "1.66.0",
-    "@types/node": "26.6.11"
+    "@types/node": "26.6.12"
   },
   "dependencies": {
     "2captcha": "^3.0.5-2"
