@@ -51,6 +51,19 @@ def main(url):
 @site.register()
 def List(url):
     html = utils.getHtml(url, "")
+    if html and "/leeftijd" in html:
+        gate_soup = utils.parse_html(html)
+        t_el = gate_soup.select_one('input[name="t"]') if gate_soup else None
+        r_el = gate_soup.select_one('input[name="r"]') if gate_soup else None
+        if t_el and r_el:
+            html = utils.postHtml(
+                site.url + "leeftijd",
+                form_data={
+                    "t": utils.safe_get_attr(t_el, "value", default=""),
+                    "r": utils.safe_get_attr(r_el, "value", default=""),
+                },
+                headers={"Referer": url},
+            )
     if "Geen zoekresultaten gevonden" in html or "Nothing found" in html:
         utils.eod()
         return

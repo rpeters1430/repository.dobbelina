@@ -16,6 +16,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 """
 
+import json
 import re
 from urllib.parse import quote, urljoin
 
@@ -52,7 +53,7 @@ def Main():
     )
     site.add_dir(
         "[COLOR hotpink]Search Models[/COLOR]",
-        site.url + "search/{0}/",
+        site.url + "search_v2/?ajax=1&q={0}&type=models&limit=30&offset=0",
         "Search",
         site.img_search,
     )
@@ -184,5 +185,42 @@ def Search(url, keyword=None):
     if not keyword:
         site.search_dir(url, "Search")
     else:
-        # The site only searches model names; spaces are dashes in its URLs.
-        Models(url.format(quote(keyword.strip().replace(" ", "-"))))
+        search_url = url.format(quote(keyword.strip()))
+        raw = utils.getHtml(search_url, site.url)
+        try:
+            data = json.loads(raw)
+        except Exception:
+            data = {}
+        models = data.get("results", {}).get("models", [])
+        for item in models:
+            name = utils.cleantext(item.get("name", ""))
+            model_url = item.get("url", "")
+            thumb = item.get("preview") or item.get("avatar") or site.img_cat
+            if name and model_url:
+                site.add_dir(name, model_url, "Model", thumb)
+        if data.get("has_more"):
+            next_offset = int(data.get("offset", 0)) + len(models)
+            next_url = re.sub(r"offset=\d+", "offset={}".format(next_offset), search_url)
+            site.add_dir("Next Page", next_url, "SearchModelsPage", site.img_next)
+        utils.eod()
+
+
+@site.register()
+def SearchModelsPage(url):
+    raw = utils.getHtml(url, site.url)
+    try:
+        data = json.loads(raw)
+    except Exception:
+        data = {}
+    models = data.get("results", {}).get("models", [])
+    for item in models:
+        name = utils.cleantext(item.get("name", ""))
+        model_url = item.get("url", "")
+        thumb = item.get("preview") or item.get("avatar") or site.img_cat
+        if name and model_url:
+            site.add_dir(name, model_url, "Model", thumb)
+    if data.get("has_more"):
+        next_offset = int(data.get("offset", 0)) + len(models)
+        next_url = re.sub(r"offset=\d+", "offset={}".format(next_offset), url)
+        site.add_dir("Next Page", next_url, "SearchModelsPage", site.img_next)
+    utils.eod()

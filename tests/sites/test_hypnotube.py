@@ -68,10 +68,19 @@ def test_search_without_keyword():
 
 
 def test_search_with_keyword():
-    """Test that Search with keyword calls List with constructed URL."""
-    with patch("resources.lib.sites.hypnotube.List") as mock_list:
-        hypnotube.Search("https://hypnotube.com/search/", keyword="mind control")
-        mock_list.assert_called_once_with("https://hypnotube.com/search/mind+control/")
+    """Test that Search with keyword posts query and passes HTML to List."""
+    with patch("resources.lib.utils.postHtml", return_value="<html></html>") as mock_post:
+        with patch("resources.lib.sites.hypnotube.List") as mock_list:
+            hypnotube.Search("https://hypnotube.com/search/", keyword="mind control")
+            mock_post.assert_called_once_with(
+                "https://hypnotube.com/search",
+                form_data={"q": "mind control"},
+                headers={"Referer": "https://hypnotube.com/"},
+            )
+            mock_list.assert_called_once_with(
+                "https://hypnotube.com/search/mind+control/",
+                listhtml="<html></html>",
+            )
 
 
 def test_playvid():

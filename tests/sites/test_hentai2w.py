@@ -1,86 +1,95 @@
-"""Tests for hentai2w site implementation (real-page fixtures)."""
+"""Tests for hentai2w site implementation (Inertia.js JSON)."""
+
+import json
 
 from resources.lib.sites import hentai2w
 from tests.utils.site_harness import SiteRecorder
 
-PAGES = {
-    "/channels/": "sites/hentai2w/categories.html",
-    "/video/": "sites/hentai2w/video.html",
-    "hentai2w.com/": "sites/hentai2w/listing.html",
-}
+
+def _inertia_page(component, props):
+    payload = json.dumps({"component": component, "props": props})
+    return f'<html><body><script id="app" type="application/json" data-page="app">{payload}</script></body></html>'
 
 
 def test_hentai2w_main(monkeypatch):
-    rec = SiteRecorder(monkeypatch, hentai2w, PAGES)
+    listing_html = _inertia_page("browse", {"series": {"data": [], "next_page_url": None}})
+    rec = SiteRecorder(monkeypatch, hentai2w, {})
+    monkeypatch.setattr(hentai2w.utils, "getHtml", lambda u, *a, **kw: listing_html)
 
     hentai2w.Main()
 
     cats = rec.dirs_for("Categories")
-    # /categories/ does not exist on the site; categories live under /channels/.
-    assert cats[0]["url"] == "https://hentai2w.com/channels/"
-    assert rec.dirs_for("Search")
-    assert rec.requests[0][0] == "https://hentai2w.com/videos/"
+    assert cats[0]["url"] == "https://hentai2w.com/browse"
+    assert rec.dirs_for("Search")[0]["url"] == "https://hentai2w.com/browse?q="
 
 
 def test_hentai2w_list(monkeypatch):
-    rec = SiteRecorder(monkeypatch, hentai2w, PAGES)
+    listing_html = _inertia_page(
+        "browse",
+        {
+            "series": {
+                "data": [
+                    {
+                        "title": "Sample Hentai",
+                        "slug": "sample-hentai",
+                        "cover_url": "https://hentai2w.com/storage/covers/1.webp",
+                    }
+                ],
+                "next_page_url": "https://hentai2w.com/browse?page=2",
+            }
+        },
+    )
+    rec = SiteRecorder(monkeypatch, hentai2w, {})
+    monkeypatch.setattr(hentai2w.utils, "getHtml", lambda u, *a, **kw: listing_html)
 
-    hentai2w.List("https://hentai2w.com/videos/page2.html")
+    hentai2w.List("https://hentai2w.com/browse")
 
-    assert len(rec.videos) == 4
+    assert len(rec.videos) == 1
     first = rec.videos[0]
-    assert first["name"] == (
-        "Tsuma Netori Rei: Boku no Ayamachi Kanojo no Sentaku - Episode 1"
-    )
-    assert first["url"] == (
-        "https://hentai2w.com/video/"
-        "tsuma-netori-rei-boku-no-ayamachi-kanojo-no-sentaku-episode-1-6231.html"
-    )
-    assert first["icon"].startswith("https://media.hentai2w.com/thumbs/")
-    assert first["duration"] == "27:17"
-    assert first["quality"] == "HD"
-    # "page3.html" is relative to the listing directory, not the site root.
-    assert rec.next_page == "https://hentai2w.com/videos/page3.html"
-
-
-def test_hentai2w_list_keeps_query_when_paginating(monkeypatch):
-    rec = SiteRecorder(
-        monkeypatch, hentai2w, {"hentai2w.com/": "sites/hentai2w/listing.html"}
-    )
-
-    hentai2w.List("https://hentai2w.com/channels/162/adult/?type=videos")
-
-    assert rec.next_page == (
-        "https://hentai2w.com/channels/162/adult/page3.html?type=videos"
-    )
+    assert first["name"] == "Sample Hentai"
+    assert first["url"] == "https://hentai2w.com/series/sample-hentai"
+    assert first["icon"] == "https://hentai2w.com/storage/covers/1.webp"
+    assert rec.next_page == "https://hentai2w.com/browse?page=2"
 
 
 def test_hentai2w_categories(monkeypatch):
-    rec = SiteRecorder(monkeypatch, hentai2w, PAGES)
+    cat_html = _inertia_page(
+        "browse",
+        {
+            "tagGroups": {
+                "genre": [
+                    {"name": "3D", "slug": "3d"},
+                    {"name": "Milf", "slug": "milf"},
+                ]
+            }
+        },
+    )
+    rec = SiteRecorder(monkeypatch, hentai2w, {})
+    monkeypatch.setattr(hentai2w.utils, "getHtml", lambda u, *a, **kw: cat_html)
 
-    hentai2w.Categories("https://hentai2w.com/channels/")
+    hentai2w.Categories("https://hentai2w.com/browse")
 
     cats = rec.dirs_for("List")
-    assert [c["name"] for c in cats] == [
-        "1000giri",
-        "3D",
-        "Adult",
-        "Adult Source Media",
-    ]
-    assert cats[0]["url"] == "https://hentai2w.com/channels/170/1000giri/?type=videos"
+    assert [c["name"] for c in cats] == ["3D", "Milf"]
+    assert cats[0]["url"] == "https://hentai2w.com/browse?tags=3d"
 
 
 def test_hentai2w_playvid(monkeypatch):
-    rec = SiteRecorder(monkeypatch, hentai2w, PAGES)
+    series_html = _inertia_page("series", {"episodes": [{"id": 4790, "number": 1}]})
+    watch_html = _inertia_page("watch", {"playlist": "https://hentai2w.com/stream/4790/master.m3u8"})
+    rec = SiteRecorder(monkeypatch, hentai2w, {})
+    monkeypatch.setattr(
+        hentai2w.utils,
+        "getHtml",
+        lambda u, *a, **kw: watch_html if "/watch/4790" in u else series_html,
+    )
 
-    hentai2w.Playvid("https://hentai2w.com/video/sample-6352.html", "Sample")
+    hentai2w.Playvid("https://hentai2w.com/series/sample-hentai", "Sample")
 
     assert rec.played == [
         (
             "play_from_direct_link",
-            "https://media.hentai2w.com/videos/6/8/a/e/6/"
-            "68ae69f29f49e-kanochi-x-netorare-kazoku-2-1080p-h1x.mp4"
-            "|Referer=https://hentai2w.com/",
+            "https://hentai2w.com/stream/4790/master.m3u8|Referer=https://hentai2w.com/",
         )
     ]
     assert not rec.notifications
@@ -89,15 +98,22 @@ def test_hentai2w_playvid(monkeypatch):
 def test_hentai2w_playvid_without_source_notifies(monkeypatch):
     rec = SiteRecorder(monkeypatch, hentai2w, {})
 
-    hentai2w.Playvid("https://hentai2w.com/video/sample-1.html", "Sample")
+    hentai2w.Playvid("https://hentai2w.com/series/sample-1", "Sample")
 
     assert rec.played == []
     assert rec.notifications
 
 
 def test_hentai2w_search(monkeypatch):
-    rec = SiteRecorder(monkeypatch, hentai2w, PAGES)
+    seen = []
+    rec = SiteRecorder(monkeypatch, hentai2w, {})
 
-    hentai2w.Search("https://hentai2w.com/search/{0}/", "teacher")
+    def fake_get_html(url, *a, **kw):
+        seen.append(url)
+        return _inertia_page("browse", {"series": {"data": [], "next_page_url": None}})
 
-    assert rec.requests[0][0] == "https://hentai2w.com/search/teacher/"
+    monkeypatch.setattr(hentai2w.utils, "getHtml", fake_get_html)
+
+    hentai2w.Search("https://hentai2w.com/browse?q=", "teacher")
+
+    assert seen[0] == "https://hentai2w.com/browse?q=teacher"

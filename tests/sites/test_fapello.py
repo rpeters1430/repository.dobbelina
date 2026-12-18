@@ -52,16 +52,51 @@ def test_fapello_list_names_cards_and_skips_ads(monkeypatch):
 
 
 def test_fapello_search_lists_models(monkeypatch):
+    import json
+
+    payload = json.dumps(
+        {
+            "success": True,
+            "offset": 0,
+            "has_more": False,
+            "results": {
+                "models": [
+                    {
+                        "name": "Bobbie Ann",
+                        "url": "https://fapello.com/bobbie-ann/",
+                        "preview": "https://fapello.com/content/b/o/bobbie-ann/1000/bobbie-ann_0001.jpg",
+                    },
+                    {
+                        "name": "Bobbie Sweets",
+                        "url": "https://fapello.com/bobbie-sweets/",
+                        "avatar": "https://fapello.com/content/b/o/bobbie-sweets/1000/bobbie-sweets_0001.jpg",
+                    },
+                ]
+            },
+        }
+    )
     rec = SiteRecorder(monkeypatch, fapello, PAGES)
+    seen_urls = []
 
-    fapello.Search("https://fapello.com/search/{0}/", "lea martinez")
+    def fake_get_html(url, *args, **kwargs):
+        seen_urls.append(url)
+        return payload
 
-    assert rec.requests[0][0] == "https://fapello.com/search/lea-martinez/"
+    monkeypatch.setattr(fapello.utils, "getHtml", fake_get_html)
+
+    fapello.Search(
+        "https://fapello.com/search_v2/?ajax=1&q={0}&type=models&limit=30&offset=0",
+        "lea martinez",
+    )
+
+    assert (
+        seen_urls[0]
+        == "https://fapello.com/search_v2/?ajax=1&q=lea%20martinez&type=models&limit=30&offset=0"
+    )
     models = rec.dirs_for("Model")
     assert [m["url"] for m in models] == [
         "https://fapello.com/bobbie-ann/",
         "https://fapello.com/bobbie-sweets/",
-        "https://fapello.com/bobby/",
     ]
     assert models[0]["name"] == "Bobbie Ann"
 

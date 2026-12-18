@@ -10,6 +10,7 @@ the Free Software Foundation, either version 3 of the License, or
 
 from __future__ import annotations
 
+import re
 from six.moves import urllib_parse
 
 from resources.lib import utils
@@ -57,6 +58,11 @@ def Main():
 @site.register()
 def List(url):
     html = utils.getHtml(url, site.url)
+    if html and "tsgk=" in html:
+        m = re.search(r'<noscript>.*?href="([^"]+tsgk=[^"]+)"', html, re.S | re.I)
+        if m:
+            next_u = urllib_parse.urljoin(url, m.group(1).replace("&amp;", "&"))
+            html = utils.getHtml(next_u, url)
     if not html:
         utils.eod()
         return

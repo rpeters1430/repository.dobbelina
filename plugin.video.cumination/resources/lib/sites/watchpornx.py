@@ -17,6 +17,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 """
 
 import json
+import re
 import requests
 import xbmc
 import xbmcgui
@@ -54,6 +55,11 @@ def Main():
 def List(url):
     try:
         listhtml = utils.getHtml(url)
+        if listhtml and "tsgk=" in listhtml:
+            m = re.search(r'<noscript>.*?href="([^"]+tsgk=[^"]+)"', listhtml, re.S | re.I)
+            if m:
+                next_u = urllib_parse.urljoin(url, m.group(1).replace("&amp;", "&"))
+                listhtml = utils.getHtml(next_u, url)
     except urllib_error.URLError as e:
         utils.notify(str(e))
         return

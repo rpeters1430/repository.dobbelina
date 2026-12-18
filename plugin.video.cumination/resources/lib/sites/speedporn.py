@@ -17,6 +17,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 """
 
 import json
+import re
 from six.moves import urllib_parse
 from resources.lib import utils
 from resources.lib.adultsite import AdultSite
@@ -100,6 +101,11 @@ def _add_next_page(soup, mode):
 @site.register()
 def List(url):
     listhtml = utils.getHtml(url, site.url)
+    if listhtml and "tsgk=" in listhtml:
+        m = re.search(r'<noscript>.*?href="([^"]+tsgk=[^"]+)"', listhtml, re.S | re.I)
+        if m:
+            next_u = urllib_parse.urljoin(url, m.group(1).replace("&amp;", "&"))
+            listhtml = utils.getHtml(next_u, url)
     if not listhtml:
         utils.eod()
         return

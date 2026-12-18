@@ -28,13 +28,13 @@ def Main():
     site.add_dir('[COLOR hotpink]Trending[/COLOR]', site.url + 'most-viewed/month/', 'List', site.img_cat)
     # The site's search form (searchgate.php, type=videos) redirects here;
     # plain /search/<q>/ only lists channels.
-    site.add_dir('[COLOR hotpink]Search[/COLOR]', site.url + 'search/videos/', 'Search', site.img_search)
+    site.add_dir('[COLOR hotpink]Search[/COLOR]', site.url + 'search/', 'Search', site.img_search)
     List(site.url + 'videos/page1.html')
 
 
 @site.register()
-def List(url):
-    soup = utils.parse_html(utils.getHtml(url))
+def List(url, listhtml=None):
+    soup = utils.parse_html(listhtml if listhtml is not None else utils.getHtml(url))
     for item in soup.select('[class*="item-inner-col"]'):
         link = item.select_one('a[href*="/video/"][title]')
         if not link:
@@ -62,8 +62,12 @@ def Search(url, keyword=None):
     if not keyword:
         site.search_dir(url, 'Search')
     else:
-        url += keyword.replace(' ', '+')
-        List(url + '/')
+        listhtml = utils.postHtml(
+            site.url + 'search',
+            form_data={'q': keyword},
+            headers={'Referer': site.url},
+        )
+        List(url + keyword.replace(' ', '+') + '/', listhtml=listhtml)
 
 
 @site.register()

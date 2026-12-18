@@ -71,7 +71,7 @@ VIDEO_LIST_SPEC = SoupSiteSpec(
             "mode": "List",
         },
     },
-    play_mode="EpList",
+    play_mode="Playvid",
 )
 
 
@@ -275,6 +275,14 @@ def Playvid(url, name, download=None):
     soup = utils.parse_html(listhtml)
 
     iframe = soup.select_one("iframe[src]")
+    if not iframe:
+        ep_link = soup.select_one('[data-chapter] a[href], a[href*="/episode-"]')
+        if ep_link:
+            ep_url = utils.safe_get_attr(ep_link, "href", default="")
+            if ep_url:
+                listhtml = utils.getHtml(ep_url, url)
+                soup = utils.parse_html(listhtml)
+                iframe = soup.select_one("iframe[src]") if soup else None
     if not iframe:
         vp.progress.close()
         utils.notify("Oh Oh", "No Videos found")

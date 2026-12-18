@@ -16,6 +16,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 """
 
+import html
 import re
 import xbmc
 import xbmcgui
@@ -226,8 +227,15 @@ def Play(url, name, download=None):
         if vp.resolveurl.HostedMediaFile(link):
             vp.play_from_link_to_resolve(link)
         else:
-            html = utils.getHtml(link)
-            vp.play_from_html(html)
+            html_content = utils.getHtml(link)
+            vp.play_from_html(html_content)
+        return
+
+    srcdoc_match = re.search(
+        r'<iframe[^>]+srcdoc="([^"]+)"', videohtml, re.DOTALL | re.IGNORECASE
+    )
+    if srcdoc_match:
+        vp.play_from_html(html.unescape(srcdoc_match.group(1)))
 
 
 @site.register()

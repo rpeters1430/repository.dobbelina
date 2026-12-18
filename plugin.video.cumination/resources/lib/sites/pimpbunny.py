@@ -49,10 +49,10 @@ def List(url):
 
     soup = utils.parse_html(html)
     
-    # Cards have class ui-card-video__Iv9u1W or similar
-    cards = soup.select('[class*="card-video"]')
+    # Cards have class ui-card-video__Iv9u1W or a.b6m-video
+    cards = soup.select('[class*="card-video"], a.b6m-video')
     for card in cards:
-        link_tag = card.select_one('a[href*="/videos/"]')
+        link_tag = card if card.name == 'a' else card.select_one('a[href*="/videos/"]')
         if not link_tag:
             continue
             
@@ -79,7 +79,7 @@ def List(url):
         site.add_download_link(name, videopage, "Playvid", img, name, duration=duration)
 
     # Pagination
-    next_link = soup.select_one('a[class*="pagination-next"], a[rel="next"]')
+    next_link = soup.select_one('a[class*="pagination-next"], a[rel="next"], a[aria-label*="Next" i]')
     if next_link:
         next_url = next_link.get('href')
         if next_url:
