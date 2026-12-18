@@ -1,3 +1,14 @@
+[B]Version 1.1.506[/B]
+- fix(sites): update site parsers, tests, and search profiles
+- fix(sites): repair viralxxxporn pagination and absoluporn playback
+- Merge pull request #496 from rpeters1430/renovate/ghcr.io-germondai-trawl
+- Merge pull request #497 from rpeters1430/renovate/github-actions-digest-updates
+- chore(deps): update ghcr.io/germondai/trawl docker digest to 75f2a84
+- chore(deps): update ghcr.io/germondai/trawl docker digest to 75f2a84
+- Merge pull request #494 from rpeters1430/renovate/github-actions-digest-updates
+- chore(deps): update github/codeql-action digest to 536ab0c
+- Merge pull request #492 from rpeters1430/renovate/patch-dependencies
+
 [B]Version 1.1.505[/B]
 - fix(sites): repair viralxxxporn pagination and absoluporn playback
 - Merge pull request #496 from rpeters1430/renovate/ghcr.io-germondai-trawl
