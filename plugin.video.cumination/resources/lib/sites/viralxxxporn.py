@@ -61,6 +61,62 @@ def Main():
     List(site.url)
 
 
+def _find_next_page(soup):
+    next_page = soup.select_one("a.vx-next[href], .pagination a.next[href], .pagination li.next a[href]")
+    if next_page:
+        return next_page
+    for a_tag in soup.select(".pagination a[href], .vx-pagination-list a[href]"):
+        if "next" in utils.safe_get_text(a_tag).lower():
+            return a_tag
+    return None
+
+
+def _select_video_container(soup, next_page):
+    if next_page:
+        block_id = utils.safe_get_attr(next_page, "data-block-id")
+        if block_id:
+            block = soup.select_one("#" + block_id)
+            if block:
+                return block
+    for selector in (
+        "#list_videos_latest_videos_list",
+        "#list_videos_common_videos_list",
+        "#list_videos_videos_list_search_result",
+        "#list_videos_most_recent_videos",
+    ):
+        block = soup.select_one(selector)
+        if block:
+            return block
+    return soup
+
+
+def _build_next_url(url, next_page):
+    if not next_page:
+        return ""
+    href = utils.safe_get_attr(next_page, "href")
+    if href.startswith("#"):
+        block_id = utils.safe_get_attr(next_page, "data-block-id")
+        params_raw = utils.safe_get_attr(next_page, "data-parameters")
+        if block_id and params_raw:
+            query = {"mode": "async", "function": "get_block", "block_id": block_id}
+            for part in params_raw.split(";"):
+                if ":" not in part:
+                    continue
+                key, val = part.split(":", 1)
+                if not key or not val:
+                    continue
+                for subkey in key.split("+"):
+                    if subkey:
+                        query[subkey] = val
+            base_url = url.split("?", 1)[0]
+            return "{}?{}".format(base_url, urllib_parse.urlencode(query))
+        return ""
+    next_url = _absolute_url(href)
+    if next_url and next_url != url and next_url != "#":
+        return next_url
+    return ""
+
+
 @site.register()
 def List(url):
     html = utils.getHtml(url, site.url)
@@ -69,8 +125,15 @@ def List(url):
         return
 
     soup = utils.parse_html(html)
+    next_page = _find_next_page(soup)
+    container = _select_video_container(soup, next_page)
     seen = set()
-    for item in soup.select("a.vx-media, .item, .video-item, .box"):
+    for item in container.select("a.vx-media, .item, .video-item, .box"):
+        if container is soup and item.find_parent(
+            lambda tag: tag.get("id") == "list_videos_videos_watched_right_now"
+            or "vx-slider-trending" in (tag.get("class") or [])
+        ):
+            continue
         a = item if (item.name == "a" and "/video/" in item.get("href", "")) else item.select_one("a.vx-media, a[href*='/video/']")
         if not a:
             continue
@@ -96,16 +159,9 @@ def List(url):
                 title, video_url, "Playvid", thumb, title, duration=duration
             )
 
-    next_page = soup.select_one("a.vx-next[href], .pagination a.next[href], .pagination li.next a[href]")
-    if not next_page:
-        for a_tag in soup.select(".pagination a[href], .vx-pagination-list a[href]"):
-            if "next" in utils.safe_get_text(a_tag).lower():
-                next_page = a_tag
-                break
-    if next_page:
-        next_url = _absolute_url(utils.safe_get_attr(next_page, "href"))
-        if next_url and next_url != url and next_url != "#":
-            site.add_dir("Next Page", next_url, "List", site.img_next)
+    next_url = _build_next_url(url, next_page)
+    if next_url:
+        site.add_dir("Next Page", next_url, "List", site.img_next)
 
     utils.eod()
 

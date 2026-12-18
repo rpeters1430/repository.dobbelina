@@ -63,16 +63,97 @@ def test_list_parses_fixture(monkeypatch):
 
     viralxxxporn.List("https://viralxxxporn.com/")
 
-    assert len(downloads) == 24
-    assert downloads[0]["name"] == "Lena The Plug Full Video Uncut PPV Sex Tape With Gattouz0 Leaked"
-    assert downloads[0]["url"].startswith("https://viralxxxporn.com/video/468174/")
-    assert downloads[0]["icon"] == "https://imgcdn.viralxxxporn.com/contents/videos_screenshots/468000/468174/preview.jpg"
+    assert len(downloads) == 12
+    assert downloads[0]["name"] == "Sienna Santana Gets A Creamy Facial After Tit Job"
+    assert downloads[0]["url"].startswith("https://viralxxxporn.com/video/476734/")
+    assert downloads[0]["icon"] == "https://imgcdn.viralxxxporn.com/contents/videos_screenshots/476000/476734/preview.jpg"
     assert downloads[0]["mode"] == "Playvid"
-    assert downloads[0]["duration"] == ""
+    assert downloads[0]["duration"] == "26:40"
 
     assert len(dirs) >= 1
     assert dirs[0]["name"] == "Next Page"
     assert "https://viralxxxporn.com/latest-updates/2/" in dirs[0]["url"]
+
+
+def test_list_scopes_to_paginated_block_and_skips_trending(monkeypatch):
+    html = """
+    <div id="list_videos_most_recent_videos">
+        <div class="swiper vx-slider-trending">
+            <a class="vx-media" href="/video/100/trending-one/" title="Trending One">
+                <img data-original="https://imgcdn.viralxxxporn.com/100/preview.jpg" />
+            </a>
+        </div>
+    </div>
+    <div id="list_videos_latest_videos_list">
+        <div class="item">
+            <a class="vx-media" href="/video/200/latest-one/" title="Latest One">
+                <img data-original="https://imgcdn.viralxxxporn.com/200/preview.jpg" />
+            </a>
+        </div>
+        <div class="vx-pagination-list">
+            <a class="vx-next" href="/latest-updates/2/" data-block-id="list_videos_latest_videos_list">Next</a>
+        </div>
+    </div>
+    """
+    downloads = []
+    dirs = []
+    monkeypatch.setattr(viralxxxporn.utils, "getHtml", lambda *a, **k: html)
+    monkeypatch.setattr(
+        viralxxxporn.site,
+        "add_download_link",
+        lambda name, url, mode, iconimage, desc="", **kwargs: downloads.append({"name": name, "url": url}),
+    )
+    monkeypatch.setattr(
+        viralxxxporn.site,
+        "add_dir",
+        lambda name, url, mode, iconimage="", **kwargs: dirs.append({"name": name, "url": url}),
+    )
+    monkeypatch.setattr(viralxxxporn.utils, "eod", lambda: None)
+
+    viralxxxporn.List("https://viralxxxporn.com/latest-updates/")
+
+    assert [d["name"] for d in downloads] == ["Latest One"]
+    assert dirs == [{"name": "Next Page", "url": "https://viralxxxporn.com/latest-updates/2/"}]
+
+
+def test_list_builds_ajax_next_page_for_search(monkeypatch):
+    html = """
+    <div id="list_videos_videos_list_search_result">
+        <div class="item">
+            <a class="vx-media" href="/video/300/search-one/" title="Search One">
+                <img data-original="https://imgcdn.viralxxxporn.com/300/preview.jpg" />
+            </a>
+        </div>
+        <div class="vx-pagination-list">
+            <a class="vx-next" href="#search" data-block-id="list_videos_videos_list_search_result"
+               data-parameters="q:milf;category_ids:;sort_by:;from_videos+from_albums:2">Next</a>
+        </div>
+    </div>
+    """
+    downloads = []
+    dirs = []
+    monkeypatch.setattr(viralxxxporn.utils, "getHtml", lambda *a, **k: html)
+    monkeypatch.setattr(
+        viralxxxporn.site,
+        "add_download_link",
+        lambda name, url, mode, iconimage, desc="", **kwargs: downloads.append({"name": name, "url": url}),
+    )
+    monkeypatch.setattr(
+        viralxxxporn.site,
+        "add_dir",
+        lambda name, url, mode, iconimage="", **kwargs: dirs.append({"name": name, "url": url}),
+    )
+    monkeypatch.setattr(viralxxxporn.utils, "eod", lambda: None)
+
+    viralxxxporn.List("https://viralxxxporn.com/search/milf/")
+
+    assert [d["name"] for d in downloads] == ["Search One"]
+    assert len(dirs) == 1
+    assert dirs[0]["name"] == "Next Page"
+    assert "mode=async" in dirs[0]["url"]
+    assert "function=get_block" in dirs[0]["url"]
+    assert "block_id=list_videos_videos_list_search_result" in dirs[0]["url"]
+    assert "from_videos=2" in dirs[0]["url"]
 
 
 def test_categories_parses_items(monkeypatch):
