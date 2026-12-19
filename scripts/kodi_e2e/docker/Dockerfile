@@ -5,7 +5,7 @@
 #
 # Debian 13 (trixie) ships Kodi 21 "Omega" in its own repositories. For Kodi
 # 20 "Nexus" instead, build with BASE_IMAGE=ubuntu:24.04.
-ARG BASE_IMAGE=debian:trixie@sha256:3cda3ca472ce45507a5109c6a3907093e24d9ae67d55954c9a07a45665dafba2
+ARG BASE_IMAGE=debian:trixie@sha256:a6a49c76a9f57125e5351d1fabd20e68b6ee5a0d4a2346dc95e793f240f081c9
 FROM ${BASE_IMAGE}
 
 ARG KODI_CHANNEL=distro
