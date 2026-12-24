@@ -1,7 +1,7 @@
 {
   "sites": {
     "anybunny": {
-      "consecutive_healthy": 0,
+      "consecutive_healthy": 1,
       "healthy_baseline": {
         "item_count": 177,
         "unique_title_ratio": 0.9944,
@@ -10,7 +10,7 @@
         "description_coverage": 0.887
       },
       "open_failure_signature": "fcd7ffa654c373c7",
-      "last_state": "BLOCKED",
+      "last_state": "HEALTHY",
       "runs": [
         {
           "state": "HEALTHY",
@@ -55,13 +55,6 @@
           "failure_signature": ""
         },
         {
-          "state": "HEALTHY",
-          "failed_stage": null,
-          "classification": "NONE",
-          "message": "All strict checks passed",
-          "failure_signature": ""
-        },
-        {
           "state": "BLOCKED",
           "failed_stage": "listing",
           "classification": "CHALLENGE",
@@ -109,6 +102,13 @@
           "classification": "CHALLENGE",
           "message": "Listing failed: Insufficient items (0 < 5)",
           "failure_signature": "fcd7ffa654c373c7"
+        },
+        {
+          "state": "HEALTHY",
+          "failed_stage": null,
+          "classification": "NONE",
+          "message": "All strict checks passed",
+          "failure_signature": ""
         }
       ]
     },
@@ -202,13 +202,6 @@
           "failure_signature": "fcd7ffa654c373c7"
         },
         {
-          "state": "BLOCKED",
-          "failed_stage": "listing",
-          "classification": "CHALLENGE",
-          "message": "Listing failed: Insufficient items (0 < 5)",
-          "failure_signature": "fcd7ffa654c373c7"
-        },
-        {
           "state": "HEALTHY",
           "failed_stage": null,
           "classification": "NONE",
@@ -221,11 +214,18 @@
           "classification": "CHALLENGE",
           "message": "Listing failed: Insufficient items (0 < 5)",
           "failure_signature": "fcd7ffa654c373c7"
+        },
+        {
+          "state": "BLOCKED",
+          "failed_stage": "listing",
+          "classification": "CHALLENGE",
+          "message": "Listing failed: Insufficient items (0 < 5)",
+          "failure_signature": "fcd7ffa654c373c7"
         }
       ]
     },
     "cam4": {
-      "consecutive_healthy": 137,
+      "consecutive_healthy": 138,
       "healthy_baseline": {
         "item_count": 63,
         "unique_title_ratio": 1.0,
@@ -337,13 +337,13 @@
       ]
     },
     "camsoda": {
-      "consecutive_healthy": 82,
+      "consecutive_healthy": 83,
       "healthy_baseline": {
-        "item_count": 104,
+        "item_count": 103,
         "unique_title_ratio": 1.0,
         "unique_url_ratio": 1.0,
-        "thumbnail_coverage": 0.9423,
-        "description_coverage": 0.9423
+        "thumbnail_coverage": 0.9417,
+        "description_coverage": 0.9417
       },
       "open_failure_signature": "",
       "last_state": "HEALTHY",
@@ -449,7 +449,7 @@
       ]
     },
     "chaturbate": {
-      "consecutive_healthy": 1,
+      "consecutive_healthy": 2,
       "healthy_baseline": {
         "item_count": 119,
         "unique_title_ratio": 1.0,
@@ -457,16 +457,9 @@
         "thumbnail_coverage": 0.8655,
         "description_coverage": 0.8487
       },
-      "open_failure_signature": "e25d17e09e66c7a2",
+      "open_failure_signature": "",
       "last_state": "HEALTHY",
       "runs": [
-        {
-          "state": "HEALTHY",
-          "failed_stage": null,
-          "classification": "NONE",
-          "message": "All strict checks passed",
-          "failure_signature": ""
-        },
         {
           "state": "HEALTHY",
           "failed_stage": null,
@@ -557,6 +550,13 @@
           "classification": "NONE",
           "message": "All strict checks passed",
           "failure_signature": ""
+        },
+        {
+          "state": "HEALTHY",
+          "failed_stage": null,
+          "classification": "NONE",
+          "message": "All strict checks passed",
+          "failure_signature": ""
         }
       ]
     },
@@ -580,13 +580,6 @@
           "failure_signature": ""
         },
         {
-          "state": "HEALTHY",
-          "failed_stage": null,
-          "classification": "NONE",
-          "message": "All strict checks passed",
-          "failure_signature": ""
-        },
-        {
           "state": "BLOCKED",
           "failed_stage": "playback",
           "classification": "CHALLENGE",
@@ -662,6 +655,13 @@
           "classification": "NONE",
           "message": "All strict checks passed",
           "failure_signature": ""
+        },
+        {
+          "state": "BLOCKED",
+          "failed_stage": "playback",
+          "classification": "CHALLENGE",
+          "message": "Playback step failed or skipped (SKIP)",
+          "failure_signature": "f6d082e39ae7c65f"
         },
         {
           "state": "BLOCKED",
@@ -673,7 +673,7 @@
       ]
     },
     "missav": {
-      "consecutive_healthy": 2,
+      "consecutive_healthy": 3,
       "healthy_baseline": {
         "item_count": 44,
         "unique_title_ratio": 1.0,
@@ -706,13 +706,6 @@
           "failure_signature": ""
         },
         {
-          "state": "HEALTHY",
-          "failed_stage": null,
-          "classification": "NONE",
-          "message": "All strict checks passed",
-          "failure_signature": ""
-        },
-        {
           "state": "BLOCKED",
           "failed_stage": "listing",
           "classification": "CHALLENGE",
@@ -767,6 +760,13 @@
           "classification": "CHALLENGE",
           "message": "Bot challenge not passed at main: RuntimeError: FlareSolverr error for https://missav.ws/en/new?page=1: Timed out after 30s. Check if FlareSolverr is running at http://localhost:8191/v1",
           "failure_signature": "88b8a557e8c96d60"
+        },
+        {
+          "state": "HEALTHY",
+          "failed_stage": null,
+          "classification": "NONE",
+          "message": "All strict checks passed",
+          "failure_signature": ""
         },
         {
           "state": "HEALTHY",
@@ -785,13 +785,13 @@
       ]
     },
     "porndig": {
-      "consecutive_healthy": 69,
+      "consecutive_healthy": 70,
       "healthy_baseline": {
-        "item_count": 74,
+        "item_count": 75,
         "unique_title_ratio": 1.0,
         "unique_url_ratio": 1.0,
-        "thumbnail_coverage": 0.973,
-        "description_coverage": 0.9595
+        "thumbnail_coverage": 0.9733,
+        "description_coverage": 0.96
       },
       "open_failure_signature": "",
       "last_state": "HEALTHY",
@@ -897,9 +897,9 @@
       ]
     },
     "pornhub": {
-      "consecutive_healthy": 28,
+      "consecutive_healthy": 29,
       "healthy_baseline": {
-        "item_count": 155,
+        "item_count": 205,
         "unique_title_ratio": 1.0,
         "unique_url_ratio": 1.0,
         "thumbnail_coverage": 1.0,
@@ -1009,13 +1009,13 @@
       ]
     },
     "pornkai": {
-      "consecutive_healthy": 24,
+      "consecutive_healthy": 25,
       "healthy_baseline": {
-        "item_count": 414,
-        "unique_title_ratio": 0.8116,
+        "item_count": 454,
+        "unique_title_ratio": 0.7577,
         "unique_url_ratio": 1.0,
         "thumbnail_coverage": 1.0,
-        "description_coverage": 0.7657
+        "description_coverage": 0.7863
       },
       "open_failure_signature": "",
       "last_state": "HEALTHY",
@@ -1121,7 +1121,7 @@
       ]
     },
     "spankbang": {
-      "consecutive_healthy": 0,
+      "consecutive_healthy": 1,
       "healthy_baseline": {
         "item_count": 134,
         "unique_title_ratio": 1.0,
@@ -1130,15 +1130,8 @@
         "description_coverage": 0.9776
       },
       "open_failure_signature": "d9ed7383061e3ce8",
-      "last_state": "BLOCKED",
+      "last_state": "HEALTHY",
       "runs": [
-        {
-          "state": "HEALTHY",
-          "failed_stage": null,
-          "classification": "NONE",
-          "message": "All strict checks passed",
-          "failure_signature": ""
-        },
         {
           "state": "HEALTHY",
           "failed_stage": null,
@@ -1229,11 +1222,18 @@
           "classification": "CHALLENGE",
           "message": "Bot challenge not passed at main: RuntimeError: FlareSolverr error for https://spankbang.party/new_videos/1/?o=new: Timed out after 30s. Check if FlareSolverr is running at http://localhost:8191/v1",
           "failure_signature": "d9ed7383061e3ce8"
+        },
+        {
+          "state": "HEALTHY",
+          "failed_stage": null,
+          "classification": "NONE",
+          "message": "All strict checks passed",
+          "failure_signature": ""
         }
       ]
     },
     "streamate": {
-      "consecutive_healthy": 137,
+      "consecutive_healthy": 138,
       "healthy_baseline": {
         "item_count": 103,
         "unique_title_ratio": 1.0,
@@ -1345,10 +1345,10 @@
       ]
     },
     "thothub": {
-      "consecutive_healthy": 60,
+      "consecutive_healthy": 61,
       "healthy_baseline": {
         "item_count": 100,
-        "unique_title_ratio": 0.98,
+        "unique_title_ratio": 0.95,
         "unique_url_ratio": 1.0,
         "thumbnail_coverage": 1.0,
         "description_coverage": 0.29
@@ -1457,7 +1457,7 @@
       ]
     },
     "xnxx": {
-      "consecutive_healthy": 4,
+      "consecutive_healthy": 0,
       "healthy_baseline": {
         "item_count": 249,
         "unique_title_ratio": 1.0,
@@ -1465,16 +1465,9 @@
         "thumbnail_coverage": 1.0,
         "description_coverage": 0.3373
       },
-      "open_failure_signature": "",
-      "last_state": "HEALTHY",
+      "open_failure_signature": "372864912782f26c",
+      "last_state": "BROKEN",
       "runs": [
-        {
-          "state": "BROKEN",
-          "failed_stage": "playback",
-          "classification": "PLAYBACK_FAILED",
-          "message": "Playback step failed or skipped (FAIL)",
-          "failure_signature": "9caa149365ff034e"
-        },
         {
           "state": "HEALTHY",
           "failed_stage": null,
@@ -1565,17 +1558,24 @@
           "classification": "NONE",
           "message": "All strict checks passed",
           "failure_signature": ""
+        },
+        {
+          "state": "BROKEN",
+          "failed_stage": "playback",
+          "classification": "PLAYBACK_FAILED",
+          "message": "Playback step failed or skipped (SKIP)",
+          "failure_signature": "372864912782f26c"
         }
       ]
     },
     "xvideos": {
-      "consecutive_healthy": 102,
+      "consecutive_healthy": 103,
       "healthy_baseline": {
-        "item_count": 147,
+        "item_count": 157,
         "unique_title_ratio": 1.0,
         "unique_url_ratio": 1.0,
         "thumbnail_coverage": 1.0,
-        "description_coverage": 0.6735
+        "description_coverage": 0.6943
       },
       "open_failure_signature": "",
       "last_state": "HEALTHY",
@@ -1689,16 +1689,9 @@
         "thumbnail_coverage": 1.0,
         "description_coverage": 0.0
       },
-      "open_failure_signature": "f819cad72d7e5ef5",
+      "open_failure_signature": "24e5eba93c23e2c2",
       "last_state": "BROKEN",
       "runs": [
-        {
-          "state": "BROKEN",
-          "failed_stage": "media",
-          "classification": "MEDIA_HTTP_ERROR",
-          "message": "Media probing failed: HTTP status 403 requesting media",
-          "failure_signature": "f819cad72d7e5ef5"
-        },
         {
           "state": "BROKEN",
           "failed_stage": "search",
@@ -1789,14 +1782,21 @@
           "classification": "MEDIA_HTTP_ERROR",
           "message": "Media probing failed: HTTP status 403 requesting media",
           "failure_signature": "f819cad72d7e5ef5"
+        },
+        {
+          "state": "BROKEN",
+          "failed_stage": "media",
+          "classification": "HTML_PAYLOAD",
+          "message": "Media probing failed: Server returned HTML page instead of media content",
+          "failure_signature": "24e5eba93c23e2c2"
         }
       ]
     },
     "yourlesbians": {
-      "consecutive_healthy": 62,
+      "consecutive_healthy": 63,
       "healthy_baseline": {
-        "item_count": 74,
-        "unique_title_ratio": 0.9865,
+        "item_count": 75,
+        "unique_title_ratio": 0.9867,
         "unique_url_ratio": 1.0,
         "thumbnail_coverage": 1.0,
         "description_coverage": 0.0
