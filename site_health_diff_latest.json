@@ -1,5 +1,14 @@
 {
   "current": {
+    "generated": "2026-12-25T06:20:33.341448",
+    "sites_total": 209,
+    "pass": 169,
+    "warn": 3,
+    "fail": 35,
+    "error": 0,
+    "skip": 2
+  },
+  "previous": {
     "generated": "2026-12-24T06:22:59.573795",
     "sites_total": 209,
     "pass": 170,
@@ -8,75 +17,51 @@
     "error": 0,
     "skip": 2
   },
-  "previous": {
-    "generated": "2026-12-23T06:20:32.737679",
-    "sites_total": 209,
-    "pass": 168,
-    "warn": 3,
-    "fail": 36,
-    "error": 0,
-    "skip": 2
-  },
   "summary": {
     "new_failures": 3,
-    "resolved_failures": 5,
-    "persistent_failures": 31,
+    "resolved_failures": 2,
+    "persistent_failures": 32,
     "improved_sites": 0,
     "regressions": 3,
     "step_regressions": 8
   },
   "new_failures": [
     {
-      "site": "hentaidude",
+      "site": "analdin",
       "previous": "PASS",
       "current": "FAIL",
       "class": "PARSER",
-      "message": "search: Search for 'milf' returned no videos (Notify: No videos found)",
+      "message": "search: Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)",
       "is_flaky": true,
       "stability_score": 0.6
     },
     {
-      "site": "peekvids",
+      "site": "eporner",
+      "previous": "PASS",
+      "current": "FAIL",
+      "class": "PARSER",
+      "message": "search: Search for 'latina' returned no videos",
+      "is_flaky": true,
+      "stability_score": 0.6
+    },
+    {
+      "site": "xozilla",
       "previous": "PASS",
       "current": "FAIL",
       "class": "PARSER",
       "message": "search: Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)",
       "is_flaky": false,
-      "stability_score": 0.7
-    },
-    {
-      "site": "xoxostream",
-      "previous": "PASS",
-      "current": "FAIL",
-      "class": "PARSER",
-      "message": "search: Search for 'latina' returned no videos (XOXOstream: No video found!)",
-      "is_flaky": true,
-      "stability_score": 0.6
+      "stability_score": 0.8
     }
   ],
   "resolved_failures": [
     {
-      "site": "analdin",
+      "site": "peekvids",
       "previous": "FAIL",
       "current": "PASS"
     },
     {
-      "site": "cloudbate",
-      "previous": "FAIL",
-      "current": "PASS"
-    },
-    {
-      "site": "eporner",
-      "previous": "FAIL",
-      "current": "PASS"
-    },
-    {
-      "site": "redtube",
-      "previous": "FAIL",
-      "current": "PASS"
-    },
-    {
-      "site": "xozilla",
+      "site": "xoxostream",
       "previous": "FAIL",
       "current": "PASS"
     }
@@ -125,7 +110,16 @@
       "class": "PARSER",
       "message": "search: Search for 'latina' returned no videos",
       "is_flaky": true,
-      "stability_score": 0.5
+      "stability_score": 0.4
+    },
+    {
+      "site": "hentaidude",
+      "previous": "FAIL",
+      "current": "FAIL",
+      "class": "PARSER",
+      "message": "search: Search for 'milf' returned no videos (Notify: No videos found)",
+      "is_flaky": true,
+      "stability_score": 0.6
     },
     {
       "site": "hypnotube",
@@ -203,8 +197,8 @@
       "site": "pimpbunny",
       "previous": "FAIL",
       "current": "FAIL",
-      "class": "PARSER",
-      "message": "search: Search for 'latina' returned no videos",
+      "class": "PLAYBACK",
+      "message": "play: Site could not find a stream: PimpBunny: Could not find video link",
       "is_flaky": true,
       "stability_score": 0.0
     },
@@ -232,8 +226,8 @@
       "current": "FAIL",
       "class": "PARSER",
       "message": "search: Search for 'latina' returned no videos",
-      "is_flaky": false,
-      "stability_score": 0.7
+      "is_flaky": true,
+      "stability_score": 0.6
     },
     {
       "site": "pornmd",
@@ -260,7 +254,7 @@
       "class": "CODE",
       "message": "play: ValueError: No video stream found!",
       "is_flaky": true,
-      "stability_score": 0.5
+      "stability_score": 0.4
     },
     {
       "site": "pornxp",
@@ -269,7 +263,7 @@
       "class": "PARSER",
       "message": "search: Search for 'latina' returned no videos (Oh oh: It looks like this website is too slow.)",
       "is_flaky": true,
-      "stability_score": 0.6
+      "stability_score": 0.5
     },
     {
       "site": "seaporn",
@@ -296,7 +290,7 @@
       "class": "PARSER",
       "message": "search: Search for '\u0430\u043d\u0430\u043b' returned no videos",
       "is_flaky": false,
-      "stability_score": 0.9
+      "stability_score": 0.8
     },
     {
       "site": "trannyteca",
@@ -320,8 +314,8 @@
       "site": "xhamster",
       "previous": "FAIL",
       "current": "FAIL",
-      "class": "PLAYBACK",
-      "message": "play: Site could not find a stream: Oh Oh: No playable video found.",
+      "class": "PARSER",
+      "message": "search: Search for 'latina' returned no videos (Oh Oh: No video found.)",
       "is_flaky": true,
       "stability_score": 0.4
     },
@@ -365,77 +359,37 @@
   "improved_sites": [],
   "step_regressions": [
     {
-      "site": "hentaidude",
-      "step": "search",
-      "previous": "PASS",
-      "current": "FAIL",
-      "message": "Search for 'milf' returned no videos (Notify: No videos found)",
-      "class": "PARSER",
-      "is_flaky": true,
-      "stability_score": 0.6
-    },
-    {
-      "site": "hentaidude",
-      "step": "search_play",
-      "previous": "PASS",
-      "current": "FAIL",
-      "message": "Search failed, so no search result to play",
-      "class": "UNKNOWN",
-      "is_flaky": true,
-      "stability_score": 0.6
-    },
-    {
-      "site": "peekvids",
+      "site": "analdin",
       "step": "search",
       "previous": "PASS",
       "current": "FAIL",
       "message": "Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)",
       "class": "PARSER",
-      "is_flaky": false,
-      "stability_score": 0.7
+      "is_flaky": true,
+      "stability_score": 0.6
     },
     {
-      "site": "peekvids",
+      "site": "analdin",
       "step": "search_play",
       "previous": "PASS",
       "current": "FAIL",
       "message": "Search failed, so no search result to play",
       "class": "UNKNOWN",
-      "is_flaky": false,
-      "stability_score": 0.7
+      "is_flaky": true,
+      "stability_score": 0.6
     },
     {
-      "site": "pimpbunny",
+      "site": "eporner",
       "step": "search",
       "previous": "PASS",
       "current": "FAIL",
       "message": "Search for 'latina' returned no videos",
       "class": "PARSER",
       "is_flaky": true,
-      "stability_score": 0.0
-    },
-    {
-      "site": "xhamster",
-      "step": "play",
-      "previous": "SKIP",
-      "current": "FAIL",
-      "message": "Site could not find a stream: Oh Oh: No playable video found.",
-      "class": "PLAYBACK",
-      "is_flaky": true,
-      "stability_score": 0.4
-    },
-    {
-      "site": "xoxostream",
-      "step": "search",
-      "previous": "PASS",
-      "current": "FAIL",
-      "message": "Search for 'latina' returned no videos (XOXOstream: No video found!)",
-      "class": "PARSER",
-      "is_flaky": true,
       "stability_score": 0.6
     },
     {
-      "site": "xoxostream",
+      "site": "eporner",
       "step": "search_play",
       "previous": "PASS",
       "current": "FAIL",
@@ -443,32 +397,58 @@
       "class": "UNKNOWN",
       "is_flaky": true,
       "stability_score": 0.6
+    },
+    {
+      "site": "pimpbunny",
+      "step": "play",
+      "previous": "SKIP",
+      "current": "FAIL",
+      "message": "Site could not find a stream: PimpBunny: Could not find video link",
+      "class": "PLAYBACK",
+      "is_flaky": true,
+      "stability_score": 0.0
+    },
+    {
+      "site": "xhamster",
+      "step": "search",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search for 'latina' returned no videos (Oh Oh: No video found.)",
+      "class": "PARSER",
+      "is_flaky": true,
+      "stability_score": 0.4
+    },
+    {
+      "site": "xozilla",
+      "step": "search",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)",
+      "class": "PARSER",
+      "is_flaky": false,
+      "stability_score": 0.8
+    },
+    {
+      "site": "xozilla",
+      "step": "search_play",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search failed, so no search result to play",
+      "class": "UNKNOWN",
+      "is_flaky": false,
+      "stability_score": 0.8
     }
   ],
   "deltas": [
     {
       "site": "analdin",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
-      "detail": ""
-    },
-    {
-      "site": "cloudbate",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
+      "previous": "PASS",
+      "current": "FAIL",
+      "kind": "regression",
       "detail": ""
     },
     {
       "site": "eporner",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
-      "detail": ""
-    },
-    {
-      "site": "hentaidude",
       "previous": "PASS",
       "current": "FAIL",
       "kind": "regression",
@@ -476,13 +456,6 @@
     },
     {
       "site": "peekvids",
-      "previous": "PASS",
-      "current": "FAIL",
-      "kind": "regression",
-      "detail": ""
-    },
-    {
-      "site": "redtube",
       "previous": "FAIL",
       "current": "PASS",
       "kind": "improvement",
@@ -490,16 +463,16 @@
     },
     {
       "site": "xoxostream",
-      "previous": "PASS",
-      "current": "FAIL",
-      "kind": "regression",
+      "previous": "FAIL",
+      "current": "PASS",
+      "kind": "improvement",
       "detail": ""
     },
     {
       "site": "xozilla",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
+      "previous": "PASS",
+      "current": "FAIL",
+      "kind": "regression",
       "detail": ""
     }
   ]
