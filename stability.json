@@ -51,8 +51,8 @@
       "FAIL",
       "FAIL",
       "FAIL",
-      "FAIL",
       "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
@@ -62,7 +62,7 @@
   "absoluporn": {
     "history": [
       "FAIL",
-      "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -72,7 +72,7 @@
       "PASS",
       "PASS"
     ],
-    "stability_score": 0.8
+    "stability_score": 0.9
   },
   "allclassic": {
     "history": [
@@ -106,7 +106,6 @@
   },
   "analdin": {
     "history": [
-      "FAIL",
       "PASS",
       "PASS",
       "FAIL",
@@ -115,6 +114,7 @@
       "PASS",
       "FAIL",
       "PASS",
+      "FAIL",
       "FAIL"
     ],
     "stability_score": 0.6
@@ -250,9 +250,9 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS"
+      "FAIL"
     ],
-    "stability_score": 1.0
+    "stability_score": 0.9
   },
   "blendporn": {
     "history": [
@@ -367,8 +367,8 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS",
       "FAIL",
+      "PASS",
       "PASS",
       "PASS"
     ],
@@ -381,8 +381,8 @@
       "FAIL",
       "FAIL",
       "FAIL",
-      "FAIL",
       "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
@@ -409,15 +409,15 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS",
       "FAIL",
       "FAIL",
       "PASS",
       "FAIL",
       "PASS",
+      "FAIL",
       "FAIL"
     ],
-    "stability_score": 0.6
+    "stability_score": 0.5
   },
   "erogarga": {
     "history": [
@@ -557,10 +557,10 @@
   "freshporno": {
     "history": [
       "FAIL",
+      "PASS",
+      "PASS",
+      "PASS",
       "FAIL",
-      "PASS",
-      "PASS",
-      "PASS",
       "FAIL",
       "FAIL",
       "FAIL",
@@ -587,7 +587,7 @@
   "fullxcinema": {
     "history": [
       "FAIL",
-      "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -597,7 +597,7 @@
       "PASS",
       "PASS"
     ],
-    "stability_score": 0.8
+    "stability_score": 0.9
   },
   "fyxxr": {
     "history": [
@@ -621,8 +621,8 @@
       "WARN",
       "WARN",
       "WARN",
-      "WARN",
       "FAIL",
+      "WARN",
       "WARN",
       "WARN",
       "WARN"
@@ -692,13 +692,13 @@
   "hentaidude": {
     "history": [
       "FAIL",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
       "FAIL",
-      "PASS",
-      "PASS",
-      "PASS",
-      "PASS",
-      "PASS",
-      "PASS",
       "FAIL",
       "FAIL"
     ],
@@ -831,13 +831,13 @@
       "FAIL",
       "FAIL",
       "FAIL",
-      "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
       "PASS"
     ],
-    "stability_score": 0.4
+    "stability_score": 0.5
   },
   "hqporner": {
     "history": [
@@ -846,13 +846,13 @@
       "FAIL",
       "FAIL",
       "FAIL",
-      "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
       "PASS"
     ],
-    "stability_score": 0.4
+    "stability_score": 0.5
   },
   "japteenx": {
     "history": [
@@ -995,8 +995,8 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS",
       "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -1023,8 +1023,8 @@
     "history": [
       "FAIL",
       "FAIL",
-      "FAIL",
       "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL",
@@ -1097,8 +1097,8 @@
   "missav": {
     "history": [
       "PASS",
-      "PASS",
       "SKIP",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -1263,7 +1263,7 @@
     "history": [
       "FAIL",
       "FAIL",
-      "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -1272,7 +1272,7 @@
       "PASS",
       "PASS"
     ],
-    "stability_score": 0.7
+    "stability_score": 0.8
   },
   "noodlemagazine": {
     "history": [
@@ -1337,7 +1337,6 @@
   "peekvids": {
     "history": [
       "PASS",
-      "PASS",
       "FAIL",
       "FAIL",
       "PASS",
@@ -1345,9 +1344,10 @@
       "PASS",
       "PASS",
       "FAIL",
-      "PASS"
+      "PASS",
+      "FAIL"
     ],
-    "stability_score": 0.7
+    "stability_score": 0.6
   },
   "perverzija": {
     "history": [
@@ -1360,9 +1360,9 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS"
+      "FAIL"
     ],
-    "stability_score": 1.0
+    "stability_score": 0.9
   },
   "pimpbunny": {
     "history": [
@@ -1431,8 +1431,8 @@
       "FAIL",
       "FAIL",
       "FAIL",
-      "FAIL",
       "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
@@ -1505,14 +1505,14 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
     ],
-    "stability_score": 0.5
+    "stability_score": 0.4
   },
   "porngo": {
     "history": [
@@ -1581,8 +1581,8 @@
       "SKIP",
       "SKIP",
       "SKIP",
-      "SKIP",
       "PASS",
+      "SKIP",
       "SKIP",
       "SKIP",
       "SKIP"
@@ -1682,8 +1682,8 @@
   "pornroom": {
     "history": [
       "PASS",
-      "PASS",
       "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -1726,18 +1726,18 @@
   },
   "pornxp": {
     "history": [
-      "PASS",
       "FAIL",
       "FAIL",
       "PASS",
       "PASS",
       "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
     ],
-    "stability_score": 0.4
+    "stability_score": 0.3
   },
   "premiumporn": {
     "history": [
@@ -1771,7 +1771,6 @@
   },
   "redtube": {
     "history": [
-      "PASS",
       "FAIL",
       "PASS",
       "PASS",
@@ -1780,9 +1779,10 @@
       "PASS",
       "FAIL",
       "PASS",
-      "PASS"
+      "PASS",
+      "FAIL"
     ],
-    "stability_score": 0.8
+    "stability_score": 0.7
   },
   "rule34video": {
     "history": [
@@ -1791,8 +1791,8 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS",
       "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS"
@@ -1817,8 +1817,8 @@
   "sextb": {
     "history": [
       "PASS",
-      "PASS",
       "WARN",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -1831,7 +1831,6 @@
   },
   "sexyporn": {
     "history": [
-      "FAIL",
       "PASS",
       "FAIL",
       "FAIL",
@@ -1840,7 +1839,8 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS"
+      "PASS",
+      "FAIL"
     ],
     "stability_score": 0.7
   },
@@ -1862,8 +1862,8 @@
   "spankbang": {
     "history": [
       "PASS",
-      "PASS",
       "SKIP",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -1877,7 +1877,6 @@
   "speedporn": {
     "history": [
       "FAIL",
-      "FAIL",
       "PASS",
       "PASS",
       "PASS",
@@ -1885,7 +1884,8 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS"
+      "PASS",
+      "FAIL"
     ],
     "stability_score": 0.8
   },
@@ -1966,13 +1966,13 @@
   },
   "sxyprn": {
     "history": [
-      "FAIL",
       "PASS",
       "FAIL",
       "FAIL",
       "PASS",
       "PASS",
       "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
@@ -2017,12 +2017,12 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
     ],
-    "stability_score": 0.7
+    "stability_score": 0.6
   },
   "thepornarea": {
     "history": [
@@ -2106,8 +2106,8 @@
       "FAIL",
       "FAIL",
       "FAIL",
-      "FAIL",
       "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
@@ -2163,8 +2163,8 @@
     "history": [
       "PASS",
       "PASS",
-      "PASS",
       "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -2192,7 +2192,7 @@
   "vaginanl": {
     "history": [
       "FAIL",
-      "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -2202,7 +2202,7 @@
       "PASS",
       "PASS"
     ],
-    "stability_score": 0.8
+    "stability_score": 0.9
   },
   "vipporns": {
     "history": [
@@ -2326,13 +2326,13 @@
   },
   "xhamster": {
     "history": [
-      "FAIL",
       "PASS",
       "FAIL",
       "FAIL",
       "PASS",
       "PASS",
       "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
@@ -2374,30 +2374,30 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS",
       "FAIL",
       "PASS",
       "PASS",
       "PASS",
       "PASS",
-      "PASS"
+      "PASS",
+      "FAIL"
     ],
-    "stability_score": 0.9
+    "stability_score": 0.8
   },
   "xozilla": {
     "history": [
       "PASS",
       "PASS",
       "PASS",
-      "PASS",
       "FAIL",
       "PASS",
       "PASS",
       "FAIL",
       "PASS",
+      "FAIL",
       "FAIL"
     ],
-    "stability_score": 0.7
+    "stability_score": 0.6
   },
   "xsharings": {
     "history": [
@@ -2446,8 +2446,8 @@
   },
   "xxdbx": {
     "history": [
-      "PASS",
       "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -2523,16 +2523,16 @@
     "history": [
       "FAIL",
       "FAIL",
-      "FAIL",
       "PASS",
       "PASS",
       "PASS",
       "PASS",
       "FAIL",
       "FAIL",
-      "FAIL"
+      "FAIL",
+      "PASS"
     ],
-    "stability_score": 0.4
+    "stability_score": 0.5
   },
   "yourlesbians": {
     "history": [
@@ -2627,24 +2627,24 @@
   "mangoporn": {
     "history": [
       "FAIL",
-      "FAIL",
       "PASS",
       "FAIL",
       "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
       "PASS",
       "PASS"
     ],
-    "stability_score": 0.6
+    "stability_score": 0.7
   },
   "heavyfetish": {
     "history": [
       "PASS",
       "PASS",
-      "PASS",
       "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -2701,8 +2701,8 @@
   },
   "ikisoda": {
     "history": [
-      "PASS",
       "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -2721,8 +2721,8 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS",
       "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS"
@@ -2776,8 +2776,8 @@
   },
   "curbate": {
     "history": [
-      "PASS",
       "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -2791,13 +2791,13 @@
   },
   "hentaicity": {
     "history": [
-      "FAIL",
       "PASS",
       "FAIL",
       "FAIL",
       "PASS",
       "PASS",
       "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
@@ -2852,7 +2852,7 @@
   "fapello": {
     "history": [
       "PASS",
-      "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL",
@@ -2862,7 +2862,7 @@
       "FAIL",
       "FAIL"
     ],
-    "stability_score": 0.2
+    "stability_score": 0.1
   },
   "helloporn": {
     "history": [
@@ -2976,8 +2976,8 @@
       "FAIL",
       "FAIL",
       "FAIL",
-      "FAIL",
       "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
@@ -3021,13 +3021,13 @@
       "PASS",
       "PASS",
       "PASS",
-      "PASS",
+      "WARN",
       "WARN",
       "WARN",
       "WARN",
       "WARN"
     ],
-    "stability_score": 0.6
+    "stability_score": 0.5
   },
   "hentaihaven": {
     "history": [
@@ -3061,10 +3061,10 @@
   },
   "pornslash": {
     "history": [
+      "PASS",
+      "PASS",
+      "PASS",
       "FAIL",
-      "PASS",
-      "PASS",
-      "PASS",
       "FAIL",
       "FAIL",
       "FAIL",
@@ -3108,7 +3108,7 @@
     "history": [
       "FAIL",
       "FAIL",
-      "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -3117,17 +3117,17 @@
       "PASS",
       "PASS"
     ],
-    "stability_score": 0.7
+    "stability_score": 0.8
   },
   "xlovecam": {
     "history": [
-      "FAIL",
       "PASS",
       "FAIL",
       "PASS",
       "FAIL",
       "FAIL",
       "PASS",
+      "FAIL",
       "FAIL",
       "FAIL",
       "FAIL"
@@ -3136,7 +3136,6 @@
   },
   "xoxostream": {
     "history": [
-      "FAIL",
       "PASS",
       "FAIL",
       "FAIL",
@@ -3145,9 +3144,10 @@
       "PASS",
       "PASS",
       "FAIL",
+      "PASS",
       "PASS"
     ],
-    "stability_score": 0.5
+    "stability_score": 0.6
   },
   "camwhorestv": {
     "history": [
@@ -3167,7 +3167,7 @@
   "hentai2w": {
     "history": [
       "FAIL",
-      "FAIL",
+      "PASS",
       "PASS",
       "PASS",
       "PASS",
@@ -3177,7 +3177,7 @@
       "PASS",
       "PASS"
     ],
-    "stability_score": 0.8
+    "stability_score": 0.9
   },
   "pornyteen": {
     "history": [
