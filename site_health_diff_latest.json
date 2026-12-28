@@ -1,5 +1,14 @@
 {
   "current": {
+    "generated": "2026-12-28T06:31:13.942359",
+    "sites_total": 209,
+    "pass": 167,
+    "warn": 3,
+    "fail": 36,
+    "error": 0,
+    "skip": 3
+  },
+  "previous": {
     "generated": "2026-12-27T06:20:15.696237",
     "sites_total": 209,
     "pass": 170,
@@ -8,26 +17,35 @@
     "error": 0,
     "skip": 3
   },
-  "previous": {
-    "generated": "2026-12-26T06:19:21.943446",
-    "sites_total": 209,
-    "pass": 163,
-    "warn": 3,
-    "fail": 41,
-    "error": 0,
-    "skip": 2
-  },
   "summary": {
-    "new_failures": 2,
-    "resolved_failures": 11,
-    "persistent_failures": 30,
-    "improved_sites": 0,
-    "regressions": 4,
-    "step_regressions": 6
+    "new_failures": 10,
+    "resolved_failures": 6,
+    "persistent_failures": 26,
+    "improved_sites": 2,
+    "regressions": 11,
+    "step_regressions": 18
   },
   "new_failures": [
     {
-      "site": "pornroom",
+      "site": "ecamrips",
+      "previous": "PASS",
+      "current": "FAIL",
+      "class": "PARSER",
+      "message": "search: Search for 'meybaldini' returned no videos (Oh oh: It looks like this website is down.)",
+      "is_flaky": false,
+      "stability_score": 1.0
+    },
+    {
+      "site": "hqporner",
+      "previous": "PASS",
+      "current": "FAIL",
+      "class": "NETWORK",
+      "message": "Site process timed out after 140s",
+      "is_flaky": true,
+      "stability_score": 0.6
+    },
+    {
+      "site": "justfullporn",
       "previous": "PASS",
       "current": "FAIL",
       "class": "PARSER",
@@ -36,68 +54,97 @@
       "stability_score": 0.9
     },
     {
-      "site": "youporn",
+      "site": "mangoporn",
+      "previous": "PASS",
+      "current": "FAIL",
+      "class": "ENV",
+      "message": "main: RuntimeError: FlareSolverr error for https://mangoporn.net/: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1",
+      "is_flaky": false,
+      "stability_score": 0.8
+    },
+    {
+      "site": "onlyjerk",
+      "previous": "PASS",
+      "current": "FAIL",
+      "class": "ENV",
+      "message": "search: RuntimeError: FlareSolverr error for https://onlyjerk.net/?s=latina: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1",
+      "is_flaky": false,
+      "stability_score": 1.0
+    },
+    {
+      "site": "sexyporn",
+      "previous": "PASS",
+      "current": "FAIL",
+      "class": "PARSER",
+      "message": "search: Search for 'latina' returned no videos",
+      "is_flaky": false,
+      "stability_score": 0.7
+    },
+    {
+      "site": "watchpornx",
+      "previous": "PASS",
+      "current": "FAIL",
+      "class": "ENV",
+      "message": "main: RuntimeError: FlareSolverr error for https://watchpornx.com/adult: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1",
+      "is_flaky": false,
+      "stability_score": 0.9
+    },
+    {
+      "site": "xlovecam",
       "previous": "PASS",
       "current": "FAIL",
       "class": "PARSER",
       "message": "search: Search for 'latina' returned no videos",
       "is_flaky": true,
-      "stability_score": 0.5
+      "stability_score": 0.3
+    },
+    {
+      "site": "xoxostream",
+      "previous": "PASS",
+      "current": "FAIL",
+      "class": "PARSER",
+      "message": "search: Search for 'latina' returned no videos (XOXOstream: No video found!)",
+      "is_flaky": true,
+      "stability_score": 0.6
+    },
+    {
+      "site": "xozilla",
+      "previous": "PASS",
+      "current": "FAIL",
+      "class": "PARSER",
+      "message": "search: Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)",
+      "is_flaky": true,
+      "stability_score": 0.6
     }
   ],
   "resolved_failures": [
     {
-      "site": "analdin",
+      "site": "beemtube",
       "previous": "FAIL",
       "current": "PASS"
     },
     {
-      "site": "hentaicity",
+      "site": "freshporno",
       "previous": "FAIL",
       "current": "PASS"
     },
     {
-      "site": "peekvids",
+      "site": "pornmd",
       "previous": "FAIL",
       "current": "PASS"
     },
     {
-      "site": "redtube",
+      "site": "pornroom",
       "previous": "FAIL",
       "current": "PASS"
     },
     {
-      "site": "sexyporn",
+      "site": "trannyteca",
       "previous": "FAIL",
       "current": "PASS"
     },
     {
-      "site": "speedporn",
-      "previous": "FAIL",
-      "current": "PASS"
-    },
-    {
-      "site": "sxyprn",
-      "previous": "FAIL",
-      "current": "PASS"
-    },
-    {
-      "site": "xhamster",
-      "previous": "FAIL",
-      "current": "PASS"
-    },
-    {
-      "site": "xlovecam",
-      "previous": "FAIL",
-      "current": "PASS"
-    },
-    {
-      "site": "xnxx",
-      "previous": "FAIL",
-      "current": "PASS"
-    },
-    {
-      "site": "xozilla",
+      "site": "youporn",
       "previous": "FAIL",
       "current": "PASS"
     }
@@ -111,15 +158,6 @@
       "message": "main: RuntimeError: FlareSolverr error for https://aagmal.my/: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1",
       "is_flaky": true,
       "stability_score": 0.1
-    },
-    {
-      "site": "beemtube",
-      "previous": "FAIL",
-      "current": "FAIL",
-      "class": "PARSER",
-      "message": "search: Search for 'latina' returned no videos",
-      "is_flaky": false,
-      "stability_score": 0.9
     },
     {
       "site": "cumlouder",
@@ -137,7 +175,7 @@
       "class": "PARSER",
       "message": "search: Search for 'latina' returned no videos",
       "is_flaky": true,
-      "stability_score": 0.5
+      "stability_score": 0.4
     },
     {
       "site": "fapello",
@@ -146,16 +184,7 @@
       "class": "PARSER",
       "message": "search: Search for 'kylie' returned no videos",
       "is_flaky": true,
-      "stability_score": 0.1
-    },
-    {
-      "site": "freshporno",
-      "previous": "FAIL",
-      "current": "FAIL",
-      "class": "PARSER",
-      "message": "search: Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)",
-      "is_flaky": true,
-      "stability_score": 0.3
+      "stability_score": 0.0
     },
     {
       "site": "hentaidude",
@@ -189,7 +218,7 @@
       "previous": "FAIL",
       "current": "FAIL",
       "class": "PARSER",
-      "message": "search: Search for 'latina' returned no videos",
+      "message": "search: Search for 'latina' returned no videos (Oh oh: It looks like this website is too slow.)",
       "is_flaky": true,
       "stability_score": 0.0
     },
@@ -245,14 +274,14 @@
       "class": "PARSER",
       "message": "search: Search for 'latina' returned no videos",
       "is_flaky": false,
-      "stability_score": 0.9
+      "stability_score": 0.8
     },
     {
       "site": "pimpbunny",
       "previous": "FAIL",
       "current": "FAIL",
-      "class": "PLAYBACK",
-      "message": "play: Site could not find a stream: PimpBunny: Could not find video link",
+      "class": "PARSER",
+      "message": "search: Search for 'latina' returned no videos",
       "is_flaky": true,
       "stability_score": 0.0
     },
@@ -270,7 +299,7 @@
       "previous": "FAIL",
       "current": "FAIL",
       "class": "ENV",
-      "message": "search: RuntimeError: FlareSolverr error for https://porndoe.com/search?keywords=latina: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1",
+      "message": "main: RuntimeError: FlareSolverr error for https://porndoe.com/: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1",
       "is_flaky": true,
       "stability_score": 0.0
     },
@@ -281,16 +310,7 @@
       "class": "PARSER",
       "message": "search: Search for 'latina' returned no videos",
       "is_flaky": true,
-      "stability_score": 0.4
-    },
-    {
-      "site": "pornmd",
-      "previous": "FAIL",
-      "current": "FAIL",
-      "class": "PARSER",
-      "message": "search: Search for 'latina' returned no videos",
-      "is_flaky": true,
-      "stability_score": 0.0
+      "stability_score": 0.3
     },
     {
       "site": "porno365",
@@ -308,7 +328,7 @@
       "class": "CODE",
       "message": "play: ValueError: No video stream found!",
       "is_flaky": true,
-      "stability_score": 0.3
+      "stability_score": 0.2
     },
     {
       "site": "pornxp",
@@ -335,23 +355,14 @@
       "class": "PARSER",
       "message": "search: Search for '\u0430\u043d\u0430\u043b' returned no videos",
       "is_flaky": true,
-      "stability_score": 0.6
-    },
-    {
-      "site": "trannyteca",
-      "previous": "FAIL",
-      "current": "FAIL",
-      "class": "PARSER",
-      "message": "search: Search for 'latina' returned no videos (Oh oh: It looks like this website is down.)",
-      "is_flaky": true,
-      "stability_score": 0.1
+      "stability_score": 0.5
     },
     {
       "site": "uflash",
       "previous": "FAIL",
       "current": "FAIL",
-      "class": "PARSER",
-      "message": "search: Search for 'latina' returned no videos",
+      "class": "PLAYBACK",
+      "message": "play: Site could not find a stream: Oh oh: Couldn't find video source",
       "is_flaky": true,
       "stability_score": 0.0
     },
@@ -374,173 +385,332 @@
       "stability_score": 0.1
     }
   ],
-  "improved_sites": [],
+  "improved_sites": [
+    {
+      "site": "missav",
+      "previous": "SKIP",
+      "current": "PASS"
+    },
+    {
+      "site": "sextb",
+      "previous": "WARN",
+      "current": "PASS"
+    }
+  ],
   "step_regressions": [
     {
+      "site": "ecamrips",
+      "step": "search",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search for 'meybaldini' returned no videos (Oh oh: It looks like this website is down.)",
+      "class": "PARSER",
+      "is_flaky": false,
+      "stability_score": 1.0
+    },
+    {
+      "site": "ecamrips",
+      "step": "search_play",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search failed, so no search result to play",
+      "class": "UNKNOWN",
+      "is_flaky": false,
+      "stability_score": 1.0
+    },
+    {
+      "site": "justfullporn",
+      "step": "search",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search for 'latina' returned no videos",
+      "class": "PARSER",
+      "is_flaky": false,
+      "stability_score": 0.9
+    },
+    {
+      "site": "justfullporn",
+      "step": "search_play",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search failed, so no search result to play",
+      "class": "UNKNOWN",
+      "is_flaky": false,
+      "stability_score": 0.9
+    },
+    {
+      "site": "mangoporn",
+      "step": "main",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "RuntimeError: FlareSolverr error for https://mangoporn.net/: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1",
+      "class": "ENV",
+      "is_flaky": false,
+      "stability_score": 0.8
+    },
+    {
+      "site": "onlyjerk",
+      "step": "search",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "RuntimeError: FlareSolverr error for https://onlyjerk.net/?s=latina: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1",
+      "class": "ENV",
+      "is_flaky": false,
+      "stability_score": 1.0
+    },
+    {
       "site": "pimpbunny",
+      "step": "search",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search for 'latina' returned no videos",
+      "class": "PARSER",
+      "is_flaky": true,
+      "stability_score": 0.0
+    },
+    {
+      "site": "porndoe",
+      "step": "main",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "RuntimeError: FlareSolverr error for https://porndoe.com/: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1",
+      "class": "ENV",
+      "is_flaky": true,
+      "stability_score": 0.0
+    },
+    {
+      "site": "sexyporn",
+      "step": "search",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search for 'latina' returned no videos",
+      "class": "PARSER",
+      "is_flaky": false,
+      "stability_score": 0.7
+    },
+    {
+      "site": "sexyporn",
+      "step": "search_play",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search failed, so no search result to play",
+      "class": "UNKNOWN",
+      "is_flaky": false,
+      "stability_score": 0.7
+    },
+    {
+      "site": "uflash",
       "step": "play",
       "previous": "SKIP",
       "current": "FAIL",
-      "message": "Site could not find a stream: PimpBunny: Could not find video link",
+      "message": "Site could not find a stream: Oh oh: Couldn't find video source",
       "class": "PLAYBACK",
       "is_flaky": true,
       "stability_score": 0.0
     },
     {
-      "site": "pornroom",
-      "step": "search",
+      "site": "watchpornx",
+      "step": "main",
       "previous": "PASS",
       "current": "FAIL",
-      "message": "Search for 'latina' returned no videos",
-      "class": "PARSER",
-      "is_flaky": false,
-      "stability_score": 0.9
-    },
-    {
-      "site": "pornroom",
-      "step": "search_play",
-      "previous": "PASS",
-      "current": "FAIL",
-      "message": "Search failed, so no search result to play",
-      "class": "UNKNOWN",
-      "is_flaky": false,
-      "stability_score": 0.9
-    },
-    {
-      "site": "sextb",
-      "step": "categories",
-      "previous": "SKIP",
-      "current": "FAIL",
-      "message": "RuntimeError: FlareSolverr error for https://sextb.net/genres: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1",
+      "message": "RuntimeError: FlareSolverr error for https://watchpornx.com/adult: Timed out after 35s. Check if FlareSolverr is running at http://localhost:8191/v1",
       "class": "ENV",
       "is_flaky": false,
       "stability_score": 0.9
     },
     {
-      "site": "youporn",
+      "site": "xlovecam",
       "step": "search",
       "previous": "PASS",
       "current": "FAIL",
       "message": "Search for 'latina' returned no videos",
       "class": "PARSER",
       "is_flaky": true,
-      "stability_score": 0.5
+      "stability_score": 0.3
     },
     {
-      "site": "youporn",
+      "site": "xlovecam",
       "step": "search_play",
       "previous": "PASS",
       "current": "FAIL",
       "message": "Search failed, so no search result to play",
       "class": "UNKNOWN",
       "is_flaky": true,
-      "stability_score": 0.5
+      "stability_score": 0.3
+    },
+    {
+      "site": "xoxostream",
+      "step": "search",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search for 'latina' returned no videos (XOXOstream: No video found!)",
+      "class": "PARSER",
+      "is_flaky": true,
+      "stability_score": 0.6
+    },
+    {
+      "site": "xoxostream",
+      "step": "search_play",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search failed, so no search result to play",
+      "class": "UNKNOWN",
+      "is_flaky": true,
+      "stability_score": 0.6
+    },
+    {
+      "site": "xozilla",
+      "step": "search",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search for 'latina' returned no videos (Oh oh: It looks like the page does not exist.)",
+      "class": "PARSER",
+      "is_flaky": true,
+      "stability_score": 0.6
+    },
+    {
+      "site": "xozilla",
+      "step": "search_play",
+      "previous": "PASS",
+      "current": "FAIL",
+      "message": "Search failed, so no search result to play",
+      "class": "UNKNOWN",
+      "is_flaky": true,
+      "stability_score": 0.6
     }
   ],
   "deltas": [
     {
-      "site": "analdin",
+      "site": "beemtube",
       "previous": "FAIL",
       "current": "PASS",
       "kind": "improvement",
       "detail": ""
     },
     {
-      "site": "hentaicity",
+      "site": "ecamrips",
+      "previous": "PASS",
+      "current": "FAIL",
+      "kind": "regression",
+      "detail": ""
+    },
+    {
+      "site": "freshporno",
       "previous": "FAIL",
       "current": "PASS",
       "kind": "improvement",
+      "detail": ""
+    },
+    {
+      "site": "hqporner",
+      "previous": "PASS",
+      "current": "FAIL",
+      "kind": "regression",
+      "detail": ""
+    },
+    {
+      "site": "justfullporn",
+      "previous": "PASS",
+      "current": "FAIL",
+      "kind": "regression",
+      "detail": ""
+    },
+    {
+      "site": "mangoporn",
+      "previous": "PASS",
+      "current": "FAIL",
+      "kind": "regression",
       "detail": ""
     },
     {
       "site": "missav",
+      "previous": "SKIP",
+      "current": "PASS",
+      "kind": "improvement",
+      "detail": ""
+    },
+    {
+      "site": "onlyjerk",
+      "previous": "PASS",
+      "current": "FAIL",
+      "kind": "regression",
+      "detail": ""
+    },
+    {
+      "site": "pornmd",
+      "previous": "FAIL",
+      "current": "PASS",
+      "kind": "improvement",
+      "detail": ""
+    },
+    {
+      "site": "pornroom",
+      "previous": "FAIL",
+      "current": "PASS",
+      "kind": "improvement",
+      "detail": ""
+    },
+    {
+      "site": "sextb",
+      "previous": "WARN",
+      "current": "PASS",
+      "kind": "improvement",
+      "detail": ""
+    },
+    {
+      "site": "sexyporn",
+      "previous": "PASS",
+      "current": "FAIL",
+      "kind": "regression",
+      "detail": ""
+    },
+    {
+      "site": "speedporn",
       "previous": "PASS",
       "current": "SKIP",
       "kind": "regression",
       "detail": ""
     },
     {
-      "site": "peekvids",
+      "site": "trannyteca",
       "previous": "FAIL",
       "current": "PASS",
       "kind": "improvement",
       "detail": ""
     },
     {
-      "site": "pornroom",
+      "site": "watchpornx",
       "previous": "PASS",
       "current": "FAIL",
       "kind": "regression",
-      "detail": ""
-    },
-    {
-      "site": "redtube",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
-      "detail": ""
-    },
-    {
-      "site": "sextb",
-      "previous": "PASS",
-      "current": "WARN",
-      "kind": "regression",
-      "detail": ""
-    },
-    {
-      "site": "sexyporn",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
-      "detail": ""
-    },
-    {
-      "site": "speedporn",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
-      "detail": ""
-    },
-    {
-      "site": "sxyprn",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
-      "detail": ""
-    },
-    {
-      "site": "xhamster",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
       "detail": ""
     },
     {
       "site": "xlovecam",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
+      "previous": "PASS",
+      "current": "FAIL",
+      "kind": "regression",
       "detail": ""
     },
     {
-      "site": "xnxx",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
+      "site": "xoxostream",
+      "previous": "PASS",
+      "current": "FAIL",
+      "kind": "regression",
       "detail": ""
     },
     {
       "site": "xozilla",
-      "previous": "FAIL",
-      "current": "PASS",
-      "kind": "improvement",
+      "previous": "PASS",
+      "current": "FAIL",
+      "kind": "regression",
       "detail": ""
     },
     {
       "site": "youporn",
-      "previous": "PASS",
-      "current": "FAIL",
-      "kind": "regression",
+      "previous": "FAIL",
+      "current": "PASS",
+      "kind": "improvement",
       "detail": ""
     }
   ]
