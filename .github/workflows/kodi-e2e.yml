@@ -103,7 +103,7 @@ jobs:
         shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     services:
       flaresolverr:
-        image: ghcr.io/germondai/trawl@sha256:75f2a84f57b366666cfa27b641927308312c8348f7b7531ca17cfe7c20e0f6d9
+        image: ghcr.io/germondai/trawl@sha256:d7fedd0172e3f47d1535908c86a90852d63af1ff04cbc4d9a8ab033df4a15b5d
         ports:
           - 8191:8191
     env:
